@@ -22,7 +22,7 @@
 			"chloe.horseymod.client.Horseymod2Client"
 		],
 		"fabric-datagen": [
-			"chloe.horseymod.client.Horseymod2DataGenerator"
+			"chloe.horseymod.client.HorseymodDatagen"
 		]
 	},
 	"mixins": [
