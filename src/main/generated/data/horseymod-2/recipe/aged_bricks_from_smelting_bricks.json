@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:smelting",
+  "category": "blocks",
+  "cookingtime": 300,
+  "experience": 0.1,
+  "group": "aged_bricks",
+  "ingredient": "minecraft:bricks",
+  "result": {
+    "id": "horseymod-2:aged_bricks"
+  }
+}

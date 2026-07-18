@@ -1,3 +1,10 @@
 {
-  "block.horseymod-2.aged_bricks": "Aged Bricks"
+  "block.horseymod-2.aged_brick_slab": "Aged Brick Slab",
+  "block.horseymod-2.aged_brick_stairs": "Aged Brick Stairs",
+  "block.horseymod-2.aged_brick_wall": "Aged Brick Wall",
+  "block.horseymod-2.aged_bricks": "Aged Bricks",
+  "block.horseymod-2.willow_log": "Willow Log",
+  "block.horseymod-2.willow_planks": "Willow Planks",
+  "block.horseymod-2.willow_slab": "Willow Slab",
+  "block.horseymod-2.willow_stairs": "Willow Stairs"
 }

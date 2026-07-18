@@ -1,0 +1,15 @@
+// 26.2	-999999999-01-01T00:00:00	horseymod 2/Horseymod Recipes
+b49d4486c1c4336804da7df8a3c04beea2f4298a data/horseymod-2/advancement/recipes/building_blocks/aged_brick_slab.json
+a727b875bfeee1ea3463be4456c1467e69d83a3c data/horseymod-2/advancement/recipes/building_blocks/aged_brick_stairs.json
+357198fc5f12ccd2fe00ab091371c558f69f4f99 data/horseymod-2/advancement/recipes/building_blocks/aged_brick_wall.json
+bc7a9f85e573cebedcf17bfcba91101effc4767d data/horseymod-2/advancement/recipes/building_blocks/aged_bricks_from_smelting_bricks.json
+8a0278069114bfcdfc81f985e6f9f8c973de17bb data/horseymod-2/advancement/recipes/building_blocks/willow_planks.json
+63cf51afc6cc2d723c413bd749d6d9a0dc948a8d data/horseymod-2/advancement/recipes/building_blocks/willow_slab.json
+0d76264cfc7acd827a33494ab23031563cbc00ec data/horseymod-2/advancement/recipes/building_blocks/willow_stairs.json
+3e8a925395ace5ea1304aaa28563e6a0e1036bad data/horseymod-2/recipe/aged_brick_slab.json
+1232a82074d8d8a1f147f676326cb82e93a31ee8 data/horseymod-2/recipe/aged_brick_stairs.json
+2b3ba6b2b45b29ca6160c80042e36915d247d986 data/horseymod-2/recipe/aged_brick_wall.json
+d40af4b4351819bc6e2e179fb4714c9d09d48168 data/horseymod-2/recipe/aged_bricks_from_smelting_bricks.json
+754dc6817934155a3a9507cb82891ef0fd4d2e79 data/horseymod-2/recipe/willow_planks.json
+219db6a149172e2645446bcf969f3ae286b7369e data/horseymod-2/recipe/willow_slab.json
+2788fbf6b7faef5eff2de5565c5f813cbab6188e data/horseymod-2/recipe/willow_stairs.json

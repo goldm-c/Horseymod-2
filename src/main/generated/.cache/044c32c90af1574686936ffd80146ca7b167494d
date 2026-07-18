@@ -1,0 +1,9 @@
+// 26.2	-999999999-01-01T00:00:00	horseymod 2/Block Loot Tables
+28b59ff61971c79e0d3a833818161f57b693929e data/horseymod-2/loot_table/blocks/aged_brick_slab.json
+a6fa43719af3ac905c023c7f5ce51b01fbbe1bab data/horseymod-2/loot_table/blocks/aged_brick_stairs.json
+a573ab148ee6c800d2251887c825782a55bbb3cd data/horseymod-2/loot_table/blocks/aged_brick_wall.json
+fc179021384ddfc1f3ca00c4266bc7dca1cc86f6 data/horseymod-2/loot_table/blocks/aged_bricks.json
+b11090f39c530b0e9ea8dbfd67ffc19f99a20a32 data/horseymod-2/loot_table/blocks/willow_log.json
+6bb6094e2e5eebcc0dad3e8ee9a5699d924c193c data/horseymod-2/loot_table/blocks/willow_planks.json
+32ebaa0748111448970a32f68da70996afb233e6 data/horseymod-2/loot_table/blocks/willow_slab.json
+033c50257f70ce7c98f438794b27f63ed22cfefc data/horseymod-2/loot_table/blocks/willow_stairs.json

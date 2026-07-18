@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "group": "planks",
+  "ingredients": [
+    "#horseymod-2:willow_logs"
+  ],
+  "result": {
+    "count": 4,
+    "id": "horseymod-2:willow_planks"
+  }
+}

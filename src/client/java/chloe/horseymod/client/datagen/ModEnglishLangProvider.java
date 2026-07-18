@@ -15,5 +15,12 @@ public class ModEnglishLangProvider extends FabricLanguageProvider {
     @Override
     public void generateTranslations(HolderLookup.Provider holderLookup, TranslationBuilder translationBuilder) {
         translationBuilder.add("block.horseymod-2.aged_bricks", "Aged Bricks");
+        translationBuilder.add("block.horseymod-2.aged_brick_slab", "Aged Brick Slab");
+        translationBuilder.add("block.horseymod-2.aged_brick_stairs", "Aged Brick Stairs");
+        translationBuilder.add("block.horseymod-2.aged_brick_wall", "Aged Brick Wall");
+        translationBuilder.add("block.horseymod-2.willow_log", "Willow Log");
+        translationBuilder.add("block.horseymod-2.willow_planks", "Willow Planks");
+        translationBuilder.add("block.horseymod-2.willow_slab", "Willow Slab");
+        translationBuilder.add("block.horseymod-2.willow_stairs", "Willow Stairs");
     }
 }
