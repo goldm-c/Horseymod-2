@@ -1,3 +1,19 @@
 // 26.2	-999999999-01-01T00:00:00	horseymod 2/Tags for minecraft:block
-84d03dfda8f1e840efcc63b1ff810ab94b2a0ec2 data/minecraft/tags/block/mineable/axe.json
-14772afea8c280a3622fac6e9f0a74b2cce0e124 data/minecraft/tags/block/mineable/pickaxe.json
+8cf15a9b1bc57aeb149a1a64513fca51cf6aefd9 data/minecraft/tags/block/dirt.json
+45126b5a8a1198c207391cae8152dc0bb3f43cca data/minecraft/tags/block/fence_gates.json
+110b093a64d9c6a8e0a1541eb81cf6b29da61d29 data/minecraft/tags/block/leaves.json
+2818ce1f54dac7532cd35bcc2c7caf086e3eef36 data/minecraft/tags/block/mineable/axe.json
+110b093a64d9c6a8e0a1541eb81cf6b29da61d29 data/minecraft/tags/block/mineable/hoe.json
+d8c656f0b07ed5da00f8edfc9094a4c085d8db08 data/minecraft/tags/block/mineable/pickaxe.json
+b5920432b6b3def6b1a81428cf81a59a7d04929e data/minecraft/tags/block/mineable/shovel.json
+b5920432b6b3def6b1a81428cf81a59a7d04929e data/minecraft/tags/block/overrides_mushroom_light_requirement.json
+5f32aba91b7d85ee65ee1b4c90eeb2d3f8c95446 data/minecraft/tags/block/slabs.json
+255ade31f15ae28dd7f7691c6ea95bcd3847b4a0 data/minecraft/tags/block/stairs.json
+7f938ee173fac243865fd704739fd307ddde8579 data/minecraft/tags/block/supports_cactus.json
+0c6eec7aab15823a965ee71291e7a07edcf84109 data/minecraft/tags/block/unstable_bottom_center.json
+1cbe121bd7ff3d09d1aa8dca251fc28de4a2c0cc data/minecraft/tags/block/walls.json
+acf9dbdb2f93a942dda646ca0463cbe58f780d7a data/minecraft/tags/block/wooden_buttons.json
+072965f6054053d72760fccf879a0b78c3077282 data/minecraft/tags/block/wooden_fences.json
+c4bfd46c29ca98eee83803e8bd62a5b61cd1fbc7 data/minecraft/tags/block/wooden_pressure_plates.json
+d8193bced5536b841ef9308c1aabb0a80bc5e9f6 data/minecraft/tags/block/wooden_slabs.json
+87f0b7372275adf44e4885b0443924a317ed6305 data/minecraft/tags/block/wooden_stairs.json

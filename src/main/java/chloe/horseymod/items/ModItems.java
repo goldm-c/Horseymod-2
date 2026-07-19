@@ -1,11 +1,14 @@
 package chloe.horseymod.items;
 
 import chloe.horseymod.Horseymod2;
+import chloe.horseymod.blocks.ModBlocks;
+import net.fabricmc.fabric.api.creativetab.v1.CreativeModeTabEvents;
 import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.Identifier;
 import net.minecraft.resources.ResourceKey;
+import net.minecraft.world.item.CreativeModeTabs;
 import net.minecraft.world.item.Item;
 
 import java.util.function.Function;
@@ -22,5 +25,6 @@ public class ModItems {
 
     public static void registerModItems() {
         Horseymod2.LOGGER.info("Registering Mod Items for " + Horseymod2.MOD_ID);
+
     }
 }

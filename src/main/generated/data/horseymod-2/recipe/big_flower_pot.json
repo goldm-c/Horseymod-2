@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "#": "#minecraft:dirt",
+    "b": "minecraft:brick"
+  },
+  "pattern": [
+    "b b",
+    "b#b",
+    "bbb"
+  ],
+  "result": {
+    "id": "horseymod-2:big_flower_pot"
+  }
+}

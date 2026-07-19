@@ -1,10 +1,16 @@
 package chloe.horseymod.client.datagen;
 
+import chloe.horseymod.Horseymod2;
 import chloe.horseymod.blocks.ModBlocks;
 import net.fabricmc.fabric.api.datagen.v1.FabricPackOutput;
 import net.fabricmc.fabric.api.datagen.v1.provider.FabricTagsProvider;
 import net.minecraft.core.HolderLookup;
+import net.minecraft.core.registries.Registries;
+import net.minecraft.resources.Identifier;
 import net.minecraft.tags.BlockTags;
+import net.minecraft.tags.TagKey;
+import net.minecraft.world.item.Item;
+import net.minecraft.world.level.block.Block;
 
 import java.util.concurrent.CompletableFuture;
 
@@ -16,14 +22,82 @@ public class ModBlockTagsProvider extends FabricTagsProvider.BlockTagsProvider {
     @Override
     protected void addTags(HolderLookup.Provider registries) {
         tag(BlockTags.MINEABLE_WITH_PICKAXE)
+                .add(ModBlocks.getRK(ModBlocks.MALACHITE))
+                .add(ModBlocks.getRK(ModBlocks.MALACHITE_SLAB))
+                .add(ModBlocks.getRK(ModBlocks.MALACHITE_STAIRS))
+                .add(ModBlocks.getRK(ModBlocks.MALACHITE_WALL))
+                .add(ModBlocks.getRK(ModBlocks.POLISHED_MALACHITE))
+                .add(ModBlocks.getRK(ModBlocks.POLISHED_MALACHITE_SLAB))
+                .add(ModBlocks.getRK(ModBlocks.POLISHED_MALACHITE_STAIRS))
+                .add(ModBlocks.getRK(ModBlocks.POLISHED_MALACHITE_WALL))
                 .add(ModBlocks.getRK(ModBlocks.AGED_BRICKS))
                 .add(ModBlocks.getRK(ModBlocks.AGED_BRICK_SLAB))
                 .add(ModBlocks.getRK(ModBlocks.AGED_BRICK_STAIRS))
-                .add(ModBlocks.getRK(ModBlocks.AGED_BRICK_WALL));
+                .add(ModBlocks.getRK(ModBlocks.AGED_BRICK_WALL))
+                .add(ModBlocks.getRK(ModBlocks.BIG_FLOWER_POT));
         tag(BlockTags.MINEABLE_WITH_AXE)
                 .add(ModBlocks.getRK(ModBlocks.WILLOW_LOG))
+                .add(ModBlocks.getRK(ModBlocks.WILLOW_WOOD))
+                .add(ModBlocks.getRK(ModBlocks.STRIPPED_WILLOW_LOG))
+                .add(ModBlocks.getRK(ModBlocks.STRIPPED_WILLOW_WOOD))
                 .add(ModBlocks.getRK(ModBlocks.WILLOW_PLANKS))
                 .add(ModBlocks.getRK(ModBlocks.WILLOW_SLAB))
+                .add(ModBlocks.getRK(ModBlocks.WILLOW_STAIRS))
+                .add(ModBlocks.getRK(ModBlocks.WILLOW_BUTTON))
+                .add(ModBlocks.getRK(ModBlocks.WILLOW_PRESSURE_PLATE))
+                .add(ModBlocks.getRK(ModBlocks.WILLOW_FENCE))
+                .add(ModBlocks.getRK(ModBlocks.WILLOW_FENCE_GATE));
+        tag(BlockTags.MINEABLE_WITH_SHOVEL)
+                .add(ModBlocks.getRK(ModBlocks.MULCH));
+        tag(BlockTags.MINEABLE_WITH_HOE)
+                .add(ModBlocks.getRK(ModBlocks.WILLOW_LEAVES))
+                .add(ModBlocks.getRK(ModBlocks.WILLOW_VINES));
+
+        tag(BlockTags.LEAVES)
+                .add(ModBlocks.getRK(ModBlocks.WILLOW_LEAVES))
+                .add(ModBlocks.getRK(ModBlocks.WILLOW_VINES));
+
+        tag(BlockTags.SLABS)
+                .add(ModBlocks.getRK(ModBlocks.MALACHITE_SLAB))
+                .add(ModBlocks.getRK(ModBlocks.POLISHED_MALACHITE_SLAB))
+                .add(ModBlocks.getRK(ModBlocks.AGED_BRICK_SLAB));
+
+        tag(BlockTags.WOODEN_SLABS)
+                .add(ModBlocks.getRK(ModBlocks.WILLOW_SLAB));
+
+        tag(BlockTags.STAIRS)
+                .add(ModBlocks.getRK(ModBlocks.MALACHITE_STAIRS))
+                .add(ModBlocks.getRK(ModBlocks.POLISHED_MALACHITE_STAIRS))
+                .add(ModBlocks.getRK(ModBlocks.AGED_BRICK_STAIRS));
+
+        tag(BlockTags.WOODEN_STAIRS)
                 .add(ModBlocks.getRK(ModBlocks.WILLOW_STAIRS));
+
+        tag(BlockTags.WALLS)
+                .add(ModBlocks.getRK(ModBlocks.MALACHITE_WALL))
+                .add(ModBlocks.getRK(ModBlocks.POLISHED_MALACHITE_WALL))
+                .add(ModBlocks.getRK(ModBlocks.AGED_BRICK_WALL));
+
+        tag(BlockTags.WOODEN_FENCES)
+                .add(ModBlocks.getRK(ModBlocks.WILLOW_FENCE));
+
+        tag(BlockTags.FENCE_GATES)
+                .add(ModBlocks.getRK(ModBlocks.WILLOW_FENCE_GATE));
+
+        tag(BlockTags.WOODEN_BUTTONS)
+                .add(ModBlocks.getRK(ModBlocks.WILLOW_BUTTON));
+
+        tag(BlockTags.WOODEN_PRESSURE_PLATES)
+                .add(ModBlocks.getRK(ModBlocks.WILLOW_PRESSURE_PLATE));
+
+        tag(BlockTags.DIRT)
+                .add(ModBlocks.getRK(ModBlocks.MULCH))
+                .add(ModBlocks.getRK(ModBlocks.BIG_FLOWER_POT));
+        tag(BlockTags.OVERRIDES_MUSHROOM_LIGHT_REQUIREMENT)
+                .add(ModBlocks.getRK(ModBlocks.MULCH));
+        tag(BlockTags.SUPPORTS_CACTUS)
+                .add(ModBlocks.getRK(ModBlocks.BIG_FLOWER_POT));
+        tag(BlockTags.UNSTABLE_BOTTOM_CENTER)
+                .add(ModBlocks.getRK(ModBlocks.WILLOW_VINES));
     }
 }

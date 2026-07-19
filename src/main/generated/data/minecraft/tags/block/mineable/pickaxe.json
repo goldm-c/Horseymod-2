@@ -1,8 +1,17 @@
 {
   "values": [
+    "horseymod-2:malachite",
+    "horseymod-2:malachite_slab",
+    "horseymod-2:malachite_stairs",
+    "horseymod-2:malachite_wall",
+    "horseymod-2:polished_malachite",
+    "horseymod-2:polished_malachite_slab",
+    "horseymod-2:polished_malachite_stairs",
+    "horseymod-2:polished_malachite_wall",
     "horseymod-2:aged_bricks",
     "horseymod-2:aged_brick_slab",
     "horseymod-2:aged_brick_stairs",
-    "horseymod-2:aged_brick_wall"
+    "horseymod-2:aged_brick_wall",
+    "horseymod-2:big_flower_pot"
   ]
 }

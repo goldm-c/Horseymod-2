@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "bottom": "horseymod-2:block/big_flower_pot_bottom",
+    "side": "horseymod-2:block/big_flower_pot_side",
+    "top": "horseymod-2:block/big_flower_pot_top"
+  }
+}

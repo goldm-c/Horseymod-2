@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "horseymod-2:block/willow_vines",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -6226080
+      }
+    ]
+  }
+}

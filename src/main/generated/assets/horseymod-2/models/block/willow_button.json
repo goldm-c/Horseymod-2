@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/button",
+  "textures": {
+    "texture": "horseymod-2:block/willow_planks"
+  }
+}

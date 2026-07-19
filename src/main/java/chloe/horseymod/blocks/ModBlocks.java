@@ -1,21 +1,45 @@
 package chloe.horseymod.blocks;
 
 import chloe.horseymod.Horseymod2;
+import net.fabricmc.fabric.api.client.rendering.v1.BlockColorRegistry;
+import net.fabricmc.fabric.api.creativetab.v1.CreativeModeTabEvents;
 import net.minecraft.resources.Identifier;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.world.item.BlockItem;
+import net.minecraft.world.item.CreativeModeTabs;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.level.block.*;
 import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.world.level.block.state.BlockBehaviour;
+import net.minecraft.world.level.block.state.properties.BlockSetType;
+import net.minecraft.world.level.block.state.properties.NoteBlockInstrument;
+import net.minecraft.world.level.block.state.properties.WoodType;
 import net.minecraft.world.level.material.MapColor;
+import net.minecraft.world.level.material.PushReaction;
 
 import java.util.function.Function;
 
 
 public class ModBlocks {
+    public static final Block MALACHITE = registerBlock("malachite",
+            Block::new, BlockBehaviour.Properties.ofFullCopy(Blocks.TUFF).mapColor(MapColor.WARPED_NYLIUM));
+    public static final Block MALACHITE_SLAB = registerBlock("malachite_slab",
+            SlabBlock::new, BlockBehaviour.Properties.ofFullCopy(ModBlocks.MALACHITE));
+    public static final Block MALACHITE_STAIRS = registerBlock("malachite_stairs",
+            settings -> new StairBlock(ModBlocks.MALACHITE.defaultBlockState(), settings), BlockBehaviour.Properties.ofFullCopy(ModBlocks.MALACHITE));
+    public static final Block MALACHITE_WALL = registerBlock("malachite_wall",
+            WallBlock::new, BlockBehaviour.Properties.ofFullCopy(ModBlocks.MALACHITE));
+    public static final Block POLISHED_MALACHITE = registerBlock("polished_malachite",
+            Block::new, BlockBehaviour.Properties.ofFullCopy(ModBlocks.MALACHITE));
+    public static final Block POLISHED_MALACHITE_SLAB = registerBlock("polished_malachite_slab",
+            SlabBlock::new, BlockBehaviour.Properties.ofFullCopy(ModBlocks.MALACHITE));
+    public static final Block POLISHED_MALACHITE_STAIRS = registerBlock("polished_malachite_stairs",
+            settings -> new StairBlock(ModBlocks.MALACHITE.defaultBlockState(), settings), BlockBehaviour.Properties.ofFullCopy(ModBlocks.MALACHITE));
+    public static final Block POLISHED_MALACHITE_WALL = registerBlock("polished_malachite_wall",
+            WallBlock::new, BlockBehaviour.Properties.ofFullCopy(ModBlocks.MALACHITE));
+
     public static final Block AGED_BRICKS = registerBlock("aged_bricks",
             Block::new, BlockBehaviour.Properties.ofFullCopy(Blocks.BRICKS).sound(SoundType.NETHER_BRICKS));
     public static final Block AGED_BRICK_SLAB = registerBlock("aged_brick_slab",
@@ -25,16 +49,38 @@ public class ModBlocks {
     public static final Block AGED_BRICK_WALL = registerBlock("aged_brick_wall",
             WallBlock::new, BlockBehaviour.Properties.ofFullCopy(ModBlocks.AGED_BRICKS));
 
+    public static final Block MULCH = registerBlock("mulch",
+            Block::new, BlockBehaviour.Properties.of().mapColor(MapColor.WOOD).strength(0.5F).sound(SoundType.CROP));
+    public static final Block BIG_FLOWER_POT = registerBlock("big_flower_pot",
+            Block::new, BlockBehaviour.Properties.of().mapColor(MapColor.TERRACOTTA_ORANGE).sound(SoundType.DECORATED_POT).instrument(NoteBlockInstrument.BASEDRUM).requiresCorrectToolForDrops().strength(1.25F, 4.2F));
+
     public static final Block WILLOW_LOG = registerBlock("willow_log",
-            RotatedPillarBlock::new, BlockBehaviour.Properties.ofFullCopy(Blocks.ACACIA_LOG));
+            RotatedPillarBlock::new, BlockBehaviour.Properties.ofFullCopy(Blocks.ACACIA_LOG).mapColor(MapColor.COLOR_LIGHT_GRAY));
+    public static final Block WILLOW_WOOD = registerBlock("willow_wood",
+            RotatedPillarBlock::new, BlockBehaviour.Properties.ofFullCopy(Blocks.ACACIA_WOOD).mapColor(MapColor.COLOR_LIGHT_GRAY));
+    public static final Block STRIPPED_WILLOW_LOG = registerBlock("stripped_willow_log",
+            RotatedPillarBlock::new, BlockBehaviour.Properties.ofFullCopy(Blocks.ACACIA_LOG).mapColor(MapColor.COLOR_LIGHT_GRAY));
+    public static final Block STRIPPED_WILLOW_WOOD = registerBlock("stripped_willow_wood",
+            RotatedPillarBlock::new, BlockBehaviour.Properties.ofFullCopy(Blocks.ACACIA_WOOD).mapColor(MapColor.COLOR_LIGHT_GRAY));
     public static final Block WILLOW_PLANKS = registerBlock("willow_planks",
             Block::new, BlockBehaviour.Properties.ofFullCopy(Blocks.ACACIA_PLANKS).mapColor(MapColor.COLOR_LIGHT_GRAY));
-
     public static final Block WILLOW_SLAB = registerBlock("willow_slab",
             SlabBlock::new, BlockBehaviour.Properties.ofFullCopy(ModBlocks.WILLOW_PLANKS));
     public static final Block WILLOW_STAIRS = registerBlock("willow_stairs",
             settings -> new StairBlock(ModBlocks.WILLOW_PLANKS.defaultBlockState(), settings), BlockBehaviour.Properties.ofFullCopy(ModBlocks.WILLOW_PLANKS));
+    public static final Block WILLOW_BUTTON = registerBlock("willow_button",
+            settings -> new ButtonBlock(BlockSetType.ACACIA, 30, settings), BlockBehaviour.Properties.ofFullCopy(Blocks.ACACIA_BUTTON));
+    public static final Block WILLOW_PRESSURE_PLATE = registerBlock("willow_pressure_plate",
+            settings -> new PressurePlateBlock(BlockSetType.ACACIA, settings), BlockBehaviour.Properties.ofFullCopy(Blocks.ACACIA_PRESSURE_PLATE));
+    public static final Block WILLOW_FENCE = registerBlock("willow_fence",
+            FenceBlock::new, BlockBehaviour.Properties.ofFullCopy(ModBlocks.WILLOW_PLANKS));
+    public static final Block WILLOW_FENCE_GATE = registerBlock("willow_fence_gate",
+            settings -> new FenceGateBlock(WoodType.ACACIA, settings), BlockBehaviour.Properties.ofFullCopy(ModBlocks.WILLOW_PLANKS));
 
+    public static final Block WILLOW_LEAVES = registerBlock("willow_leaves",
+            settings -> new TintedParticleLeavesBlock(0.01f, settings), BlockBehaviour.Properties.ofFullCopy(Blocks.ACACIA_LEAVES));
+    public static final Block WILLOW_VINES = registerBlock("willow_vines",
+            settings -> new WillowVinesBlock(0.01f, settings), BlockBehaviour.Properties.ofFullCopy(Blocks.ACACIA_LEAVES).noCollision().pushReaction(PushReaction.DESTROY));
 
     public static ResourceKey<Block> getRK(Block block) {
         return BuiltInRegistries.BLOCK.getResourceKey(block).get();
@@ -64,5 +110,43 @@ public class ModBlocks {
 
     public static void registerModBlocks() {
         Horseymod2.LOGGER.info("Registering blocks");
+        CreativeModeTabEvents.modifyOutputEvent(CreativeModeTabs.BUILDING_BLOCKS).register(output -> {
+            output.accept(WILLOW_LOG.asItem());
+            output.accept(WILLOW_WOOD.asItem());
+            output.accept(STRIPPED_WILLOW_LOG.asItem());
+            output.accept(STRIPPED_WILLOW_WOOD.asItem());
+            output.accept(WILLOW_PLANKS.asItem());
+            output.accept(WILLOW_STAIRS.asItem());
+            output.accept(WILLOW_SLAB.asItem());
+            output.accept(WILLOW_FENCE.asItem());
+            output.accept(WILLOW_FENCE_GATE.asItem());
+            output.accept(WILLOW_BUTTON.asItem());
+            output.accept(WILLOW_PRESSURE_PLATE.asItem());
+            output.accept(MALACHITE.asItem());
+            output.accept(MALACHITE_STAIRS.asItem());
+            output.accept(MALACHITE_SLAB.asItem());
+            output.accept(MALACHITE_WALL.asItem());
+            output.accept(POLISHED_MALACHITE.asItem());
+            output.accept(POLISHED_MALACHITE_STAIRS.asItem());
+            output.accept(POLISHED_MALACHITE_SLAB.asItem());
+            output.accept(POLISHED_MALACHITE_WALL.asItem());
+            output.accept(AGED_BRICKS.asItem());
+            output.accept(AGED_BRICK_STAIRS.asItem());
+            output.accept(AGED_BRICK_SLAB.asItem());
+            output.accept(AGED_BRICK_WALL.asItem());
+            output.accept(BIG_FLOWER_POT.asItem());
+        });
+        CreativeModeTabEvents.modifyOutputEvent(CreativeModeTabs.NATURAL_BLOCKS).register(output -> {
+            output.accept(MULCH.asItem());
+            output.accept(MALACHITE.asItem());
+            output.accept(MALACHITE_STAIRS.asItem());
+            output.accept(MALACHITE_SLAB.asItem());
+            output.accept(MALACHITE_WALL.asItem());
+        });
+        CreativeModeTabEvents.modifyOutputEvent(CreativeModeTabs.FUNCTIONAL_BLOCKS).register(output -> {
+
+            output.accept(WILLOW_BUTTON.asItem());
+            output.accept(WILLOW_PRESSURE_PLATE.asItem());
+        });
     }
 }

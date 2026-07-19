@@ -14,13 +14,32 @@ public class ModEnglishLangProvider extends FabricLanguageProvider {
 
     @Override
     public void generateTranslations(HolderLookup.Provider holderLookup, TranslationBuilder translationBuilder) {
+        translationBuilder.add("block.horseymod-2.malachite", "Malachite");
+        translationBuilder.add("block.horseymod-2.malachite_slab", "Malachite Slab");
+        translationBuilder.add("block.horseymod-2.malachite_stairs", "Malachite Stairs");
+        translationBuilder.add("block.horseymod-2.malachite_wall", "Malachite Wall");
+        translationBuilder.add("block.horseymod-2.polished_malachite", "Polished Malachite");
+        translationBuilder.add("block.horseymod-2.polished_malachite_slab", "Polished Malachite Slab");
+        translationBuilder.add("block.horseymod-2.polished_malachite_stairs", "Polished Malachite Stairs");
+        translationBuilder.add("block.horseymod-2.polished_malachite_wall", "Polished Malachite Wall");
         translationBuilder.add("block.horseymod-2.aged_bricks", "Aged Bricks");
         translationBuilder.add("block.horseymod-2.aged_brick_slab", "Aged Brick Slab");
         translationBuilder.add("block.horseymod-2.aged_brick_stairs", "Aged Brick Stairs");
         translationBuilder.add("block.horseymod-2.aged_brick_wall", "Aged Brick Wall");
+        translationBuilder.add("block.horseymod-2.mulch", "Mulch");
+        translationBuilder.add("block.horseymod-2.big_flower_pot", "Big Flower Pot");
         translationBuilder.add("block.horseymod-2.willow_log", "Willow Log");
+        translationBuilder.add("block.horseymod-2.willow_wood", "Willow Wood");
+        translationBuilder.add("block.horseymod-2.stripped_willow_log", "Stripped Willow Log");
+        translationBuilder.add("block.horseymod-2.stripped_willow_wood", "Stripped Willow Wood");
         translationBuilder.add("block.horseymod-2.willow_planks", "Willow Planks");
         translationBuilder.add("block.horseymod-2.willow_slab", "Willow Slab");
         translationBuilder.add("block.horseymod-2.willow_stairs", "Willow Stairs");
+        translationBuilder.add("block.horseymod-2.willow_button", "Willow Button");
+        translationBuilder.add("block.horseymod-2.willow_pressure_plate", "Willow Pressure Plate");
+        translationBuilder.add("block.horseymod-2.willow_fence", "Willow Fence");
+        translationBuilder.add("block.horseymod-2.willow_fence_gate", "Willow Fence Gate");
+        translationBuilder.add("block.horseymod-2.willow_leaves", "Willow Leaves");
+        translationBuilder.add("block.horseymod-2.willow_vines", "Willow Vines");
     }
 }

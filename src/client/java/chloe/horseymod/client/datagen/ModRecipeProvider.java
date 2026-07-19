@@ -7,8 +7,11 @@ import net.minecraft.core.HolderLookup;
 import net.minecraft.data.recipes.RecipeCategory;
 import net.minecraft.data.recipes.RecipeOutput;
 import net.minecraft.data.recipes.RecipeProvider;
+import net.minecraft.tags.ItemTags;
+import net.minecraft.world.item.Items;
 import net.minecraft.world.item.crafting.CookingBookCategory;
 import net.minecraft.world.item.crafting.Ingredient;
+import net.minecraft.world.level.ItemLike;
 import net.minecraft.world.level.block.Blocks;
 
 import java.util.List;
@@ -30,6 +33,10 @@ public class ModRecipeProvider extends FabricRecipeProvider {
                 stairBuilder(ModBlocks.WILLOW_STAIRS, Ingredient.of(ModBlocks.WILLOW_PLANKS))
                         .unlockedBy(getHasName(ModBlocks.WILLOW_PLANKS), has(ModBlocks.WILLOW_PLANKS))
                         .save(recipeOutput);
+                buttonBuilder(ModBlocks.WILLOW_BUTTON, Ingredient.of(ModBlocks.WILLOW_PLANKS));
+                pressurePlateBuilder(RecipeCategory.REDSTONE, ModBlocks.WILLOW_PRESSURE_PLATE, Ingredient.of(ModBlocks.WILLOW_PLANKS));
+                fenceBuilder(ModBlocks.WILLOW_FENCE, Ingredient.of(ModBlocks.WILLOW_PLANKS));
+                fenceGateBuilder(ModBlocks.WILLOW_FENCE_GATE, Ingredient.of(ModBlocks.WILLOW_PLANKS));
 
                 oreSmelting(
                         List.of(Blocks.BRICKS),
@@ -45,6 +52,29 @@ public class ModRecipeProvider extends FabricRecipeProvider {
                         .unlockedBy(getHasName(ModBlocks.AGED_BRICKS), has(ModBlocks.AGED_BRICKS))
                         .save(recipeOutput);
                 wall(RecipeCategory.BUILDING_BLOCKS, ModBlocks.AGED_BRICK_WALL, ModBlocks.AGED_BRICKS);
+
+                slab(RecipeCategory.BUILDING_BLOCKS, ModBlocks.MALACHITE_SLAB, ModBlocks.MALACHITE);
+                stairBuilder(ModBlocks.MALACHITE_STAIRS, Ingredient.of(ModBlocks.MALACHITE))
+                        .unlockedBy(getHasName(ModBlocks.MALACHITE), has(ModBlocks.MALACHITE))
+                        .save(recipeOutput);
+                wall(RecipeCategory.BUILDING_BLOCKS, ModBlocks.MALACHITE_WALL, ModBlocks.MALACHITE);
+
+                polishedBuilder(RecipeCategory.BUILDING_BLOCKS, ModBlocks.POLISHED_MALACHITE, Ingredient.of(ModBlocks.MALACHITE));
+
+                slab(RecipeCategory.BUILDING_BLOCKS, ModBlocks.POLISHED_MALACHITE_SLAB, ModBlocks.POLISHED_MALACHITE);
+                stairBuilder(ModBlocks.POLISHED_MALACHITE_STAIRS, Ingredient.of(ModBlocks.POLISHED_MALACHITE))
+                        .unlockedBy(getHasName(ModBlocks.POLISHED_MALACHITE), has(ModBlocks.POLISHED_MALACHITE))
+                        .save(recipeOutput);
+                wall(RecipeCategory.BUILDING_BLOCKS, ModBlocks.POLISHED_MALACHITE_WALL, ModBlocks.POLISHED_MALACHITE);
+
+                shaped(RecipeCategory.MISC, ModBlocks.BIG_FLOWER_POT, 1)
+                        .pattern("b b")
+                        .pattern("b#b")
+                        .pattern("bbb")
+                        .define('b', (ItemLike) Items.BRICK)
+                        .define('#', ItemTags.DIRT)
+                        .unlockedBy(getHasName(Items.BRICK), has(Items.BRICK))
+                        .save(output);
             }
         };
     }

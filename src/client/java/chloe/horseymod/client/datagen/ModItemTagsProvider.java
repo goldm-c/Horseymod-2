@@ -8,6 +8,7 @@ import net.fabricmc.fabric.api.datagen.v1.provider.FabricTagsProvider;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.Identifier;
+import net.minecraft.tags.ItemTags;
 import net.minecraft.tags.TagKey;
 import net.minecraft.world.item.Item;
 import org.jspecify.annotations.Nullable;
@@ -26,6 +27,12 @@ public class ModItemTagsProvider extends FabricTagsProvider.ItemTagsProvider {
     protected void addTags(HolderLookup.Provider provider) {
         tag(WILLOW_LOGS)
                 .add(ModItems.getRK(ModBlocks.WILLOW_LOG.asItem()))
+                .add(ModItems.getRK(ModBlocks.WILLOW_WOOD.asItem()))
+                .add(ModItems.getRK(ModBlocks.STRIPPED_WILLOW_LOG.asItem()))
+                .add(ModItems.getRK(ModBlocks.STRIPPED_WILLOW_WOOD.asItem()))
                 .setReplace(true);
+
+        tag(ItemTags.LOGS_THAT_BURN)
+                .addOptionalTag(WILLOW_LOGS);
     }
 }
