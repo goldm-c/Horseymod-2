@@ -38,6 +38,7 @@ public class ModBlockTagsProvider extends FabricTagsProvider.BlockTagsProvider {
         tag(BlockTags.MINEABLE_WITH_AXE)
                 .add(ModBlocks.getRK(ModBlocks.WILLOW_LOG))
                 .add(ModBlocks.getRK(ModBlocks.WILLOW_WOOD))
+                .add(ModBlocks.getRK(ModBlocks.NATURAL_WILLOW_WOOD))
                 .add(ModBlocks.getRK(ModBlocks.STRIPPED_WILLOW_LOG))
                 .add(ModBlocks.getRK(ModBlocks.STRIPPED_WILLOW_WOOD))
                 .add(ModBlocks.getRK(ModBlocks.WILLOW_PLANKS))
@@ -53,9 +54,26 @@ public class ModBlockTagsProvider extends FabricTagsProvider.BlockTagsProvider {
                 .add(ModBlocks.getRK(ModBlocks.WILLOW_LEAVES))
                 .add(ModBlocks.getRK(ModBlocks.WILLOW_VINES));
 
+        tag(BlockTags.OVERWORLD_NATURAL_LOGS)
+                .add(ModBlocks.getRK(ModBlocks.WILLOW_LOG))
+                .add(ModBlocks.getRK(ModBlocks.NATURAL_WILLOW_WOOD));
+
+        tag(BlockTags.LOGS)
+                .add(ModBlocks.getRK(ModBlocks.WILLOW_LOG))
+                .add(ModBlocks.getRK(ModBlocks.WILLOW_WOOD))
+                .add(ModBlocks.getRK(ModBlocks.NATURAL_WILLOW_WOOD))
+                .add(ModBlocks.getRK(ModBlocks.STRIPPED_WILLOW_LOG))
+                .add(ModBlocks.getRK(ModBlocks.STRIPPED_WILLOW_WOOD));
+
         tag(BlockTags.LEAVES)
                 .add(ModBlocks.getRK(ModBlocks.WILLOW_LEAVES))
                 .add(ModBlocks.getRK(ModBlocks.WILLOW_VINES));
+
+        tag(BlockTags.FLOWERS)
+                .add(ModBlocks.getRK(ModBlocks.CATTAILS));
+
+        tag(BlockTags.FLOWER_POTS)
+                .add(ModBlocks.getRK(ModBlocks.POTTED_WILLOW_SAPLING));
 
         tag(BlockTags.SLABS)
                 .add(ModBlocks.getRK(ModBlocks.MALACHITE_SLAB))

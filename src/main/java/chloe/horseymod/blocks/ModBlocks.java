@@ -1,6 +1,7 @@
 package chloe.horseymod.blocks;
 
 import chloe.horseymod.Horseymod2;
+import chloe.horseymod.world.ModTreeGrower;
 import net.fabricmc.fabric.api.client.rendering.v1.BlockColorRegistry;
 import net.fabricmc.fabric.api.creativetab.v1.CreativeModeTabEvents;
 import net.minecraft.resources.Identifier;
@@ -12,6 +13,7 @@ import net.minecraft.world.level.block.*;
 import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.registries.Registries;
+import net.minecraft.world.level.block.grower.TreeGrower;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.block.state.properties.BlockSetType;
 import net.minecraft.world.level.block.state.properties.NoteBlockInstrument;
@@ -58,6 +60,8 @@ public class ModBlocks {
             RotatedPillarBlock::new, BlockBehaviour.Properties.ofFullCopy(Blocks.ACACIA_LOG).mapColor(MapColor.COLOR_LIGHT_GRAY));
     public static final Block WILLOW_WOOD = registerBlock("willow_wood",
             RotatedPillarBlock::new, BlockBehaviour.Properties.ofFullCopy(Blocks.ACACIA_WOOD).mapColor(MapColor.COLOR_LIGHT_GRAY));
+    public static final Block NATURAL_WILLOW_WOOD = registerBlockWithoutItem("natural_willow_wood",
+            RotatedPillarBlock::new, BlockBehaviour.Properties.ofFullCopy(Blocks.ACACIA_WOOD).mapColor(MapColor.COLOR_LIGHT_GRAY));
     public static final Block STRIPPED_WILLOW_LOG = registerBlock("stripped_willow_log",
             RotatedPillarBlock::new, BlockBehaviour.Properties.ofFullCopy(Blocks.ACACIA_LOG).mapColor(MapColor.COLOR_LIGHT_GRAY));
     public static final Block STRIPPED_WILLOW_WOOD = registerBlock("stripped_willow_wood",
@@ -81,6 +85,13 @@ public class ModBlocks {
             settings -> new TintedParticleLeavesBlock(0.01f, settings), BlockBehaviour.Properties.ofFullCopy(Blocks.ACACIA_LEAVES));
     public static final Block WILLOW_VINES = registerBlock("willow_vines",
             settings -> new WillowVinesBlock(0.01f, settings), BlockBehaviour.Properties.ofFullCopy(Blocks.ACACIA_LEAVES).noCollision().pushReaction(PushReaction.DESTROY));
+    public static final Block WILLOW_SAPLING = registerBlock("willow_sapling",
+            settings -> new SaplingBlock(ModTreeGrower.WILLOW, settings), BlockBehaviour.Properties.ofFullCopy(Blocks.ACACIA_SAPLING));
+    public static final Block POTTED_WILLOW_SAPLING = registerBlockWithoutItem("potted_willow_sapling",
+            settings -> new FlowerPotBlock(ModBlocks.WILLOW_SAPLING, settings), BlockBehaviour.Properties.ofFullCopy(Blocks.POTTED_ACACIA_SAPLING));
+
+    public static final Block CATTAILS = registerBlock("cattails",
+            TallWaterFlowerBlock::new, BlockBehaviour.Properties.ofFullCopy(Blocks.ROSE_BUSH));
 
     public static ResourceKey<Block> getRK(Block block) {
         return BuiltInRegistries.BLOCK.getResourceKey(block).get();
@@ -97,6 +108,13 @@ public class ModBlocks {
         BlockItem blockItem = new BlockItem(block, new Item.Properties().setId(itemKey).useBlockDescriptionPrefix());
 
         Registry.register(BuiltInRegistries.ITEM, itemKey, blockItem);
+        return Registry.register(BuiltInRegistries.BLOCK, blockKey, block);
+    }
+
+    private static Block registerBlockWithoutItem(String name, Function<BlockBehaviour.Properties, Block> function, BlockBehaviour.Properties properties)
+    {
+        ResourceKey<Block> blockKey = keyOfBlock(name);
+        Block block = function.apply(properties.setId(blockKey));
         return Registry.register(BuiltInRegistries.BLOCK, blockKey, block);
     }
 
@@ -142,9 +160,13 @@ public class ModBlocks {
             output.accept(MALACHITE_STAIRS.asItem());
             output.accept(MALACHITE_SLAB.asItem());
             output.accept(MALACHITE_WALL.asItem());
+            output.accept(WILLOW_LOG.asItem());
+            output.accept(WILLOW_LEAVES.asItem());
+            output.accept(WILLOW_VINES.asItem());
+            output.accept(WILLOW_SAPLING.asItem());
+            output.accept(CATTAILS.asItem());
         });
         CreativeModeTabEvents.modifyOutputEvent(CreativeModeTabs.FUNCTIONAL_BLOCKS).register(output -> {
-
             output.accept(WILLOW_BUTTON.asItem());
             output.accept(WILLOW_PRESSURE_PLATE.asItem());
         });

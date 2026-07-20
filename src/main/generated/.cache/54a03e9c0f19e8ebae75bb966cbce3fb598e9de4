@@ -13,6 +13,7 @@ c85ba2482a7470b48806d966fe4237131627dc41 assets/horseymod-2/blockstates/malachit
 4d630fd02151112a59d948c8d308b72fd1f095f0 assets/horseymod-2/blockstates/polished_malachite_slab.json
 80df09cd5135fdc6ef92df6fa0b4c181e344d561 assets/horseymod-2/blockstates/polished_malachite_stairs.json
 6041120a43470d15c67269b400be9a3add0947c3 assets/horseymod-2/blockstates/polished_malachite_wall.json
+5426ecfb9c298cafdc2b168ac846fa2fda8be47d assets/horseymod-2/blockstates/potted_willow_sapling.json
 6e8b47f99fbbd7cfd74e00db8e2733eac413ebc2 assets/horseymod-2/blockstates/stripped_willow_log.json
 d86d8b6f14b55046bdf9c6c9453989bc043f8fb8 assets/horseymod-2/blockstates/willow_button.json
 04b9f3b6860b39342f32f0f90f3960fb2281f057 assets/horseymod-2/blockstates/willow_fence.json
@@ -20,6 +21,7 @@ adac4dd983eaa13ed132664821980ad1c2d3ce03 assets/horseymod-2/blockstates/willow_f
 7b2a5e85ab0b03380b873036178efc30f6d1e92a assets/horseymod-2/blockstates/willow_log.json
 2c489e1fb8cd0580c3fee9200654be661b7685ea assets/horseymod-2/blockstates/willow_planks.json
 62eddddb7e3b06599e3a4eda923a5b293f3aeb34 assets/horseymod-2/blockstates/willow_pressure_plate.json
+6edbda931127d16e0ef67c2034c0a0c14e78feae assets/horseymod-2/blockstates/willow_sapling.json
 fc0a4cc6581185b95f689db7fb61e98c2ff7efa9 assets/horseymod-2/blockstates/willow_slab.json
 b076a9f4d093a257ee6c5261453aa34e547f944f assets/horseymod-2/blockstates/willow_stairs.json
 817016128e372420859e66a1bfc4ee935a8fd4d3 assets/horseymod-2/items/aged_brick_slab.json
@@ -43,6 +45,7 @@ c88e7b7a91a977840368dad44d363d68fb8766e5 assets/horseymod-2/items/willow_fence.j
 0a874dd9488f48705ee53866149ed9077617157f assets/horseymod-2/items/willow_log.json
 5f2a9e41cb7a1d3140e926c3c64b1b5d21e6b9ee assets/horseymod-2/items/willow_planks.json
 6b932df99703a292a14dac154436c777201e1777 assets/horseymod-2/items/willow_pressure_plate.json
+d5a66113eab4cb4ec6ac870770b761f6b568e1ad assets/horseymod-2/items/willow_sapling.json
 3921eebeff7c23e9aa5d7d535823ec86f01930c5 assets/horseymod-2/items/willow_slab.json
 5e842d70ce41a1e46567fe826a434327a5aeacbb assets/horseymod-2/items/willow_stairs.json
 d20ccbe40a2333ae0bb08e21ef890af9bc304275 assets/horseymod-2/models/block/aged_brick_slab.json
@@ -77,6 +80,7 @@ c0ce251492fec5d27bebbb7d5e95604f2be17355 assets/horseymod-2/models/block/polishe
 834e535e871f09150dc5b6b0177c7c5e31c4a3ed assets/horseymod-2/models/block/polished_malachite_wall_post.json
 12f885b81b2041738a4f672308a4e85e189090e2 assets/horseymod-2/models/block/polished_malachite_wall_side.json
 70c06ee1048c2e68e5ec23499b891f76b3aa7d78 assets/horseymod-2/models/block/polished_malachite_wall_side_tall.json
+f1684cfccc88782c3859217751f931d43ef579cb assets/horseymod-2/models/block/potted_willow_sapling.json
 cdf3d95bf368a6d29319f6d30c3ee43b60e66efa assets/horseymod-2/models/block/stripped_willow_log.json
 e9d2ea64fb737c2ba9bfcd4bc68d3000ee374049 assets/horseymod-2/models/block/willow_button.json
 bde2217ead8bc2f83b3e63631751c64c2af3e007 assets/horseymod-2/models/block/willow_button_inventory.json
@@ -92,6 +96,7 @@ e240b32eadc3d70e8d80cd50533c86ba82d9f222 assets/horseymod-2/models/block/willow_
 5473ed2545f789d6c59201d22b535166f5f7a861 assets/horseymod-2/models/block/willow_planks.json
 7e6a5d56743c32fcc9a214072b124b2fa06b3c22 assets/horseymod-2/models/block/willow_pressure_plate.json
 4a21b45263068745a2441322fef84b0d19b6c54b assets/horseymod-2/models/block/willow_pressure_plate_down.json
+1dafc1a7d9efacfba025d7e706447b498dc191ef assets/horseymod-2/models/block/willow_sapling.json
 dfb9b25a1fc3d1a0359a107c75295ca3b3e72456 assets/horseymod-2/models/block/willow_slab.json
 d31fad03c53234a1f8d31e06d3da4056e9da20b1 assets/horseymod-2/models/block/willow_slab_top.json
 dd277c43d8bf327c57ca56d9369d5953a4e5b7d6 assets/horseymod-2/models/block/willow_stairs.json

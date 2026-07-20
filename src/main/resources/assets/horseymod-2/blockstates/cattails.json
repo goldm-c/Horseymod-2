@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "half=lower": {
+      "model": "horseymod-2:block/cattails_bottom"
+    },
+    "half=upper": {
+      "model": "horseymod-2:block/cattails_top"
+    }
+  }
+}

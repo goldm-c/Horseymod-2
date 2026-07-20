@@ -49,6 +49,8 @@ public class ModModelProvider extends FabricModelProvider {
         //blockModelGenerators.createAxisAlignedPillarBlock(ModBlocks.STRIPPED_WILLOW_WOOD, TexturedModel.COLUMN_ALT);
 
         //blockModelGenerators.createTintedLeaves(ModBlocks.WILLOW_LEAVES, TexturedModel.LEAVES, ARGB.opaque(0xA0FF60));
+        //blockModelGenerators.createDoublePlant(ModBlocks.CATTAILS, BlockModelGenerators.PlantType.NOT_TINTED);
+        //blockModelGenerators.createPlant(ModBlocks.WILLOW_SAPLING, ModBlocks.POTTED_WILLOW_SAPLING, BlockModelGenerators.PlantType.NOT_TINTED);
     }
 
     @Override

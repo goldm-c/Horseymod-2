@@ -9,6 +9,7 @@ bf3eb428af245304825b7a324120afb0ca8ef100 data/horseymod-2/loot_table/blocks/mala
 cf917249e26403f54bdbe8ceb8abe04f75f09acb data/horseymod-2/loot_table/blocks/malachite_stairs.json
 ad6e06619a4d0a429e73f3de20d4ece2013561e0 data/horseymod-2/loot_table/blocks/malachite_wall.json
 b12ed51535d9d7c48568355d7388cfac80c75cea data/horseymod-2/loot_table/blocks/mulch.json
+b11090f39c530b0e9ea8dbfd67ffc19f99a20a32 data/horseymod-2/loot_table/blocks/natural_willow_wood.json
 cb9e2b265beb7d4de280cfa94b59b0c37138a6af data/horseymod-2/loot_table/blocks/polished_malachite.json
 fda58ce32c268358fb1e1a11fdd737fa1fa3bf5c data/horseymod-2/loot_table/blocks/polished_malachite_slab.json
 9a9537b3b87f6d9e2b1b34f2e03a96594d4abaa9 data/horseymod-2/loot_table/blocks/polished_malachite_stairs.json
@@ -21,6 +22,7 @@ d467a6422d1845c4f706a7ca3f821c39adcb8860 data/horseymod-2/loot_table/blocks/will
 b11090f39c530b0e9ea8dbfd67ffc19f99a20a32 data/horseymod-2/loot_table/blocks/willow_log.json
 6bb6094e2e5eebcc0dad3e8ee9a5699d924c193c data/horseymod-2/loot_table/blocks/willow_planks.json
 408f04772d5af3461d26ea1061dbb25d65c00f6a data/horseymod-2/loot_table/blocks/willow_pressure_plate.json
+29a422a1f50842cf11d4343ceae8fc13a0187df5 data/horseymod-2/loot_table/blocks/willow_sapling.json
 32ebaa0748111448970a32f68da70996afb233e6 data/horseymod-2/loot_table/blocks/willow_slab.json
 033c50257f70ce7c98f438794b27f63ed22cfefc data/horseymod-2/loot_table/blocks/willow_stairs.json
 43f8edc4483d2202b4eca97a36d866cde44a1503 data/horseymod-2/loot_table/blocks/willow_wood.json

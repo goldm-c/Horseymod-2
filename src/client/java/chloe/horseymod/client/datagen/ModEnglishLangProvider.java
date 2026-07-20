@@ -30,6 +30,7 @@ public class ModEnglishLangProvider extends FabricLanguageProvider {
         translationBuilder.add("block.horseymod-2.big_flower_pot", "Big Flower Pot");
         translationBuilder.add("block.horseymod-2.willow_log", "Willow Log");
         translationBuilder.add("block.horseymod-2.willow_wood", "Willow Wood");
+        translationBuilder.add("block.horseymod-2.natural_willow_wood", "Willow Log");
         translationBuilder.add("block.horseymod-2.stripped_willow_log", "Stripped Willow Log");
         translationBuilder.add("block.horseymod-2.stripped_willow_wood", "Stripped Willow Wood");
         translationBuilder.add("block.horseymod-2.willow_planks", "Willow Planks");
@@ -41,5 +42,7 @@ public class ModEnglishLangProvider extends FabricLanguageProvider {
         translationBuilder.add("block.horseymod-2.willow_fence_gate", "Willow Fence Gate");
         translationBuilder.add("block.horseymod-2.willow_leaves", "Willow Leaves");
         translationBuilder.add("block.horseymod-2.willow_vines", "Willow Vines");
+        translationBuilder.add("block.horseymod-2.willow_sapling", "Willow Sapling");
+        translationBuilder.add("block.horseymod-2.cattails", "Cattails");
     }
 }
