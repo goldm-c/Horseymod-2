@@ -9,6 +9,7 @@ import net.minecraft.resources.ResourceKey;
 import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.CreativeModeTabs;
 import net.minecraft.world.item.Item;
+import net.minecraft.world.item.PlaceOnWaterBlockItem;
 import net.minecraft.world.level.block.*;
 import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;
@@ -80,6 +81,12 @@ public class ModBlocks {
             FenceBlock::new, BlockBehaviour.Properties.ofFullCopy(ModBlocks.WILLOW_PLANKS));
     public static final Block WILLOW_FENCE_GATE = registerBlock("willow_fence_gate",
             settings -> new FenceGateBlock(WoodType.ACACIA, settings), BlockBehaviour.Properties.ofFullCopy(ModBlocks.WILLOW_PLANKS));
+    public static final Block WILLOW_DOOR = registerBlock("willow_door",
+            settings -> new DoorBlock(BlockSetType.ACACIA, settings), BlockBehaviour.Properties.ofFullCopy(Blocks.ACACIA_DOOR));
+    public static final Block WILLOW_TRAPDOOR = registerBlock("willow_trapdoor",
+            settings -> new TrapDoorBlock(BlockSetType.ACACIA, settings), BlockBehaviour.Properties.ofFullCopy(Blocks.ACACIA_DOOR));
+    public static final Block WILLOW_SHELF = registerBlock("willow_shelf",
+            ShelfBlock::new, BlockBehaviour.Properties.ofFullCopy(Blocks.ACACIA_SHELF));
 
     public static final Block WILLOW_LEAVES = registerBlock("willow_leaves",
             settings -> new TintedParticleLeavesBlock(0.01f, settings), BlockBehaviour.Properties.ofFullCopy(Blocks.ACACIA_LEAVES));
@@ -92,6 +99,8 @@ public class ModBlocks {
 
     public static final Block CATTAILS = registerBlock("cattails",
             TallWaterFlowerBlock::new, BlockBehaviour.Properties.ofFullCopy(Blocks.ROSE_BUSH));
+    public static final Block FROGBIT = registerWaterBlock("frogbit",
+            LilyPadBlock::new, BlockBehaviour.Properties.ofFullCopy(Blocks.LILY_PAD).noCollision().noOcclusion());
 
     public static ResourceKey<Block> getRK(Block block) {
         return BuiltInRegistries.BLOCK.getResourceKey(block).get();
@@ -106,6 +115,18 @@ public class ModBlocks {
 
         Block block = function.apply(properties.setId(blockKey));
         BlockItem blockItem = new BlockItem(block, new Item.Properties().setId(itemKey).useBlockDescriptionPrefix());
+
+        Registry.register(BuiltInRegistries.ITEM, itemKey, blockItem);
+        return Registry.register(BuiltInRegistries.BLOCK, blockKey, block);
+    }
+
+    private static Block registerWaterBlock(String name, Function<BlockBehaviour.Properties, Block> function, BlockBehaviour.Properties properties)
+    {
+        ResourceKey<Block> blockKey = keyOfBlock(name);
+        ResourceKey<Item> itemKey = keyOfItem(name);
+
+        Block block = function.apply(properties.setId(blockKey));
+        BlockItem blockItem = new PlaceOnWaterBlockItem(block, new Item.Properties().setId(itemKey).useBlockDescriptionPrefix());
 
         Registry.register(BuiltInRegistries.ITEM, itemKey, blockItem);
         return Registry.register(BuiltInRegistries.BLOCK, blockKey, block);
@@ -138,6 +159,8 @@ public class ModBlocks {
             output.accept(WILLOW_SLAB.asItem());
             output.accept(WILLOW_FENCE.asItem());
             output.accept(WILLOW_FENCE_GATE.asItem());
+            output.accept(WILLOW_DOOR.asItem());
+            output.accept(WILLOW_TRAPDOOR.asItem());
             output.accept(WILLOW_BUTTON.asItem());
             output.accept(WILLOW_PRESSURE_PLATE.asItem());
             output.accept(MALACHITE.asItem());
@@ -165,10 +188,10 @@ public class ModBlocks {
             output.accept(WILLOW_VINES.asItem());
             output.accept(WILLOW_SAPLING.asItem());
             output.accept(CATTAILS.asItem());
+            output.accept(FROGBIT.asItem());
         });
         CreativeModeTabEvents.modifyOutputEvent(CreativeModeTabs.FUNCTIONAL_BLOCKS).register(output -> {
-            output.accept(WILLOW_BUTTON.asItem());
-            output.accept(WILLOW_PRESSURE_PLATE.asItem());
+            output.accept(WILLOW_SHELF.asItem());
         });
     }
 }

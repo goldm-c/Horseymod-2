@@ -37,7 +37,9 @@ public class ModRecipeProvider extends FabricRecipeProvider {
                 pressurePlateBuilder(RecipeCategory.REDSTONE, ModBlocks.WILLOW_PRESSURE_PLATE, Ingredient.of(ModBlocks.WILLOW_PLANKS));
                 fenceBuilder(ModBlocks.WILLOW_FENCE, Ingredient.of(ModBlocks.WILLOW_PLANKS));
                 fenceGateBuilder(ModBlocks.WILLOW_FENCE_GATE, Ingredient.of(ModBlocks.WILLOW_PLANKS));
-
+                doorBuilder(ModBlocks.WILLOW_DOOR, Ingredient.of(ModBlocks.WILLOW_PLANKS));
+                trapdoorBuilder(ModBlocks.WILLOW_TRAPDOOR, Ingredient.of(ModBlocks.WILLOW_PLANKS));
+                shelf(ModBlocks.WILLOW_SHELF, ModBlocks.STRIPPED_WILLOW_LOG);
                 oreSmelting(
                         List.of(Blocks.BRICKS),
                         RecipeCategory.BUILDING_BLOCKS, // Category
@@ -67,13 +69,27 @@ public class ModRecipeProvider extends FabricRecipeProvider {
                         .save(recipeOutput);
                 wall(RecipeCategory.BUILDING_BLOCKS, ModBlocks.POLISHED_MALACHITE_WALL, ModBlocks.POLISHED_MALACHITE);
 
-                shaped(RecipeCategory.MISC, ModBlocks.BIG_FLOWER_POT, 1)
+                shaped(RecipeCategory.BUILDING_BLOCKS, ModBlocks.BIG_FLOWER_POT, 1)
                         .pattern("b b")
                         .pattern("b#b")
                         .pattern("bbb")
                         .define('b', (ItemLike) Items.BRICK)
                         .define('#', ItemTags.DIRT)
                         .unlockedBy(getHasName(Items.BRICK), has(Items.BRICK))
+                        .save(output);
+
+                shaped(RecipeCategory.DECORATIONS, ModBlocks.MULCH, 2)
+                        .pattern(" / ")
+                        .pattern("/#/")
+                        .pattern(" / ")
+                        .define('/', (ItemLike) Items.STICK)
+                        .define('#', ItemTags.DIRT)
+                        .unlockedBy(getHasName(Items.STICK), has(Items.STICK))
+                        .save(output);
+
+                shapeless(RecipeCategory.MISC, Items.DYE.brown(), 2)
+                        .requires(ModBlocks.CATTAILS)
+                        .unlockedBy(getHasName(ModBlocks.CATTAILS), has(ModBlocks.CATTAILS))
                         .save(output);
             }
         };

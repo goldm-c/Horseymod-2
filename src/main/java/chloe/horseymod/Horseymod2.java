@@ -1,5 +1,6 @@
 package chloe.horseymod;
 
+import chloe.horseymod.blocks.ModBlockEntities;
 import chloe.horseymod.blocks.ModBlocks;
 import net.fabricmc.api.ModInitializer;
 
@@ -22,6 +23,7 @@ public class Horseymod2 implements ModInitializer {
 		// However, some things (like resources) may still be uninitialized.
 		// Proceed with mild caution.
 		ModBlocks.registerModBlocks();
+		ModBlockEntities.initialize();
 		LOGGER.info("Hello Fabric world!");
 	}
 

@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "horseymod-2:block/frogbit"
+      },
+      {
+        "model": "horseymod-2:block/frogbit",
+        "y": 90
+      },
+      {
+        "model": "horseymod-2:block/frogbit",
+        "y": 180
+      },
+      {
+        "model": "horseymod-2:block/frogbit",
+        "y": 270
+      }
+    ]
+  }
+}

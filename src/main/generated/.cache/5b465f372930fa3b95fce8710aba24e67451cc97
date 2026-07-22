@@ -1,3 +1,15 @@
 // 26.2	-999999999-01-01T00:00:00	horseymod 2/Tags for minecraft:item
 94795c4a2efa9b9fbdd42d055b20e71fbfaa3f35 data/horseymod-2/tags/item/willow_logs.json
+45126b5a8a1198c207391cae8152dc0bb3f43cca data/minecraft/tags/item/fence_gates.json
 f7cac51aefd7e563c128d2131e76ead0451ceef3 data/minecraft/tags/item/logs_that_burn.json
+cad87f3a9716235e0d0dcd1f15360ecf179cc1eb data/minecraft/tags/item/planks.json
+9142654233b26acea233b2131bebb7b4c0853ccb data/minecraft/tags/item/saplings.json
+9cd2a8103989af871c6a6d00611374df19ee80bc data/minecraft/tags/item/walls.json
+acf9dbdb2f93a942dda646ca0463cbe58f780d7a data/minecraft/tags/item/wooden_buttons.json
+08b02006e58b04ae683aed5e645b691d8938394f data/minecraft/tags/item/wooden_doors.json
+072965f6054053d72760fccf879a0b78c3077282 data/minecraft/tags/item/wooden_fences.json
+c4bfd46c29ca98eee83803e8bd62a5b61cd1fbc7 data/minecraft/tags/item/wooden_pressure_plates.json
+491905e9b4c014f3bfe9f12cac9d9a2f8c141b7f data/minecraft/tags/item/wooden_shelves.json
+d8193bced5536b841ef9308c1aabb0a80bc5e9f6 data/minecraft/tags/item/wooden_slabs.json
+87f0b7372275adf44e4885b0443924a317ed6305 data/minecraft/tags/item/wooden_stairs.json
+5b2da53826624f3f9aced536bc0ae27bb37cb14d data/minecraft/tags/item/wooden_trapdoors.json

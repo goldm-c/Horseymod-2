@@ -40,9 +40,13 @@ public class ModEnglishLangProvider extends FabricLanguageProvider {
         translationBuilder.add("block.horseymod-2.willow_pressure_plate", "Willow Pressure Plate");
         translationBuilder.add("block.horseymod-2.willow_fence", "Willow Fence");
         translationBuilder.add("block.horseymod-2.willow_fence_gate", "Willow Fence Gate");
+        translationBuilder.add("block.horseymod-2.willow_door", "Willow Door");
+        translationBuilder.add("block.horseymod-2.willow_trapdoor", "Willow Trapdoor");
+        translationBuilder.add("block.horseymod-2.willow_shelf", "Willow Shelf");
         translationBuilder.add("block.horseymod-2.willow_leaves", "Willow Leaves");
         translationBuilder.add("block.horseymod-2.willow_vines", "Willow Vines");
         translationBuilder.add("block.horseymod-2.willow_sapling", "Willow Sapling");
         translationBuilder.add("block.horseymod-2.cattails", "Cattails");
+        translationBuilder.add("block.horseymod-2.frogbit", "Frogbit");
     }
 }

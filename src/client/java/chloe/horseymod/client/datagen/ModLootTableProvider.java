@@ -47,5 +47,8 @@ public class ModLootTableProvider extends FabricBlockLootSubProvider {
         createPotFlowerItemTable(ModBlocks.WILLOW_SAPLING);
         createLeavesDrops(ModBlocks.WILLOW_LEAVES, ModBlocks.WILLOW_SAPLING, 0.05f);
         createLeavesDrops(ModBlocks.WILLOW_VINES, ModBlocks.WILLOW_SAPLING, 0.05f);
+        createDoorTable(ModBlocks.WILLOW_DOOR);
+        dropSelf(ModBlocks.WILLOW_TRAPDOOR);
+        createShearsOnlyDrop(ModBlocks.FROGBIT);
     }
 }

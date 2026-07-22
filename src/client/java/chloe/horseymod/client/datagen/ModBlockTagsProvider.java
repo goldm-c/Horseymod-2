@@ -108,6 +108,15 @@ public class ModBlockTagsProvider extends FabricTagsProvider.BlockTagsProvider {
         tag(BlockTags.WOODEN_PRESSURE_PLATES)
                 .add(ModBlocks.getRK(ModBlocks.WILLOW_PRESSURE_PLATE));
 
+        tag(BlockTags.WOODEN_DOORS)
+                .add(ModBlocks.getRK(ModBlocks.WILLOW_DOOR));
+
+        tag(BlockTags.WOODEN_TRAPDOORS)
+                .add(ModBlocks.getRK(ModBlocks.WILLOW_TRAPDOOR));
+
+        tag(BlockTags.WOODEN_SHELVES)
+                .add(ModBlocks.getRK(ModBlocks.WILLOW_SHELF));
+
         tag(BlockTags.DIRT)
                 .add(ModBlocks.getRK(ModBlocks.MULCH))
                 .add(ModBlocks.getRK(ModBlocks.BIG_FLOWER_POT));

@@ -5,6 +5,7 @@
   "block.horseymod-2.aged_bricks": "Aged Bricks",
   "block.horseymod-2.big_flower_pot": "Big Flower Pot",
   "block.horseymod-2.cattails": "Cattails",
+  "block.horseymod-2.frogbit": "Frogbit",
   "block.horseymod-2.malachite": "Malachite",
   "block.horseymod-2.malachite_slab": "Malachite Slab",
   "block.horseymod-2.malachite_stairs": "Malachite Stairs",
@@ -18,6 +19,7 @@
   "block.horseymod-2.stripped_willow_log": "Stripped Willow Log",
   "block.horseymod-2.stripped_willow_wood": "Stripped Willow Wood",
   "block.horseymod-2.willow_button": "Willow Button",
+  "block.horseymod-2.willow_door": "Willow Door",
   "block.horseymod-2.willow_fence": "Willow Fence",
   "block.horseymod-2.willow_fence_gate": "Willow Fence Gate",
   "block.horseymod-2.willow_leaves": "Willow Leaves",
@@ -25,8 +27,10 @@
   "block.horseymod-2.willow_planks": "Willow Planks",
   "block.horseymod-2.willow_pressure_plate": "Willow Pressure Plate",
   "block.horseymod-2.willow_sapling": "Willow Sapling",
+  "block.horseymod-2.willow_shelf": "Willow Shelf",
   "block.horseymod-2.willow_slab": "Willow Slab",
   "block.horseymod-2.willow_stairs": "Willow Stairs",
+  "block.horseymod-2.willow_trapdoor": "Willow Trapdoor",
   "block.horseymod-2.willow_vines": "Willow Vines",
   "block.horseymod-2.willow_wood": "Willow Wood"
 }

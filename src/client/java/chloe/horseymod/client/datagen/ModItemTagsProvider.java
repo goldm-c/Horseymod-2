@@ -34,5 +34,43 @@ public class ModItemTagsProvider extends FabricTagsProvider.ItemTagsProvider {
 
         tag(ItemTags.LOGS_THAT_BURN)
                 .addOptionalTag(WILLOW_LOGS);
+
+        tag(ItemTags.PLANKS)
+                .add(ModItems.getRK(ModBlocks.WILLOW_PLANKS.asItem()));
+
+        tag(ItemTags.WOODEN_SLABS)
+                .add(ModItems.getRK(ModBlocks.WILLOW_SLAB.asItem()));
+
+        tag(ItemTags.WOODEN_STAIRS)
+                .add(ModItems.getRK(ModBlocks.WILLOW_STAIRS.asItem()));
+
+        tag(ItemTags.WOODEN_FENCES)
+                .add(ModItems.getRK(ModBlocks.WILLOW_FENCE.asItem()));
+
+        tag(ItemTags.FENCE_GATES)
+                .add(ModItems.getRK(ModBlocks.WILLOW_FENCE_GATE.asItem()));
+
+        tag(ItemTags.WOODEN_DOORS)
+                .add(ModItems.getRK(ModBlocks.WILLOW_DOOR.asItem()));
+
+        tag(ItemTags.WOODEN_TRAPDOORS)
+                .add(ModItems.getRK(ModBlocks.WILLOW_TRAPDOOR.asItem()));
+
+        tag(ItemTags.WOODEN_BUTTONS)
+                .add(ModItems.getRK(ModBlocks.WILLOW_BUTTON.asItem()));
+
+        tag(ItemTags.WOODEN_PRESSURE_PLATES)
+                .add(ModItems.getRK(ModBlocks.WILLOW_PRESSURE_PLATE.asItem()));
+
+        tag(ItemTags.WOODEN_SHELVES)
+                .add(ModItems.getRK(ModBlocks.WILLOW_SHELF.asItem()));
+
+        tag(ItemTags.SAPLINGS)
+                .add(ModItems.getRK(ModBlocks.WILLOW_SAPLING.asItem()));
+
+        tag(ItemTags.WALLS)
+                .add(ModItems.getRK(ModBlocks.AGED_BRICK_WALL.asItem()))
+                .add(ModItems.getRK(ModBlocks.MALACHITE_WALL.asItem()))
+                .add(ModItems.getRK(ModBlocks.POLISHED_MALACHITE_WALL.asItem()));
     }
 }

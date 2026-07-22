@@ -40,6 +40,10 @@ public class ModModelProvider extends FabricModelProvider {
                 .fence(ModBlocks.WILLOW_FENCE)
                 .fenceGate(ModBlocks.WILLOW_FENCE_GATE);
 
+        blockModelGenerators.createDoor(ModBlocks.WILLOW_DOOR);
+        blockModelGenerators.createTrapdoor(ModBlocks.WILLOW_TRAPDOOR);
+        blockModelGenerators.createShelf(ModBlocks.WILLOW_SHELF, ModBlocks.STRIPPED_WILLOW_LOG);
+
         blockModelGenerators.createTrivialCube(ModBlocks.MULCH);
         blockModelGenerators.createTrivialBlock(ModBlocks.BIG_FLOWER_POT, TexturedModel.CUBE_TOP_BOTTOM);
 

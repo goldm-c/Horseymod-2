@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/template_shelf_unpowered",
+  "textures": {
+    "all": "horseymod-2:block/willow_shelf",
+    "particle": "horseymod-2:block/stripped_willow_log"
+  }
+}
