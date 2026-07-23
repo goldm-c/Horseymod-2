@@ -100,7 +100,7 @@ public class ModBlocks {
     public static final Block CATTAILS = registerBlock("cattails",
             TallWaterFlowerBlock::new, BlockBehaviour.Properties.ofFullCopy(Blocks.ROSE_BUSH));
     public static final Block FROGBIT = registerWaterBlock("frogbit",
-            LilyPadBlock::new, BlockBehaviour.Properties.ofFullCopy(Blocks.LILY_PAD).noCollision().noOcclusion());
+            FloatingPlantBlock::new, BlockBehaviour.Properties.ofFullCopy(Blocks.LILY_PAD).noCollision().noOcclusion());
 
     public static ResourceKey<Block> getRK(Block block) {
         return BuiltInRegistries.BLOCK.getResourceKey(block).get();
