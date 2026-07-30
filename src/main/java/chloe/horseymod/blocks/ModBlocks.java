@@ -43,6 +43,21 @@ public class ModBlocks {
     public static final Block POLISHED_MALACHITE_WALL = registerBlock("polished_malachite_wall",
             WallBlock::new, BlockBehaviour.Properties.ofFullCopy(ModBlocks.MALACHITE));
 
+    public static final Block DRIPSTONE_SLAB = registerBlock("dripstone_slab",
+            SlabBlock::new, BlockBehaviour.Properties.ofFullCopy(Blocks.DRIPSTONE_BLOCK));
+    public static final Block DRIPSTONE_STAIRS = registerBlock("dripstone_stairs",
+            settings -> new StairBlock(Blocks.DRIPSTONE_BLOCK.defaultBlockState(), settings), BlockBehaviour.Properties.ofFullCopy(Blocks.DRIPSTONE_BLOCK));
+    public static final Block DRIPSTONE_WALL = registerBlock("dripstone_wall",
+            WallBlock::new, BlockBehaviour.Properties.ofFullCopy(Blocks.DRIPSTONE_BLOCK));
+    public static final Block POLISHED_DRIPSTONE = registerBlock("polished_dripstone",
+            Block::new, BlockBehaviour.Properties.ofFullCopy(Blocks.DRIPSTONE_BLOCK));
+    public static final Block POLISHED_DRIPSTONE_SLAB = registerBlock("polished_dripstone_slab",
+            SlabBlock::new, BlockBehaviour.Properties.ofFullCopy(Blocks.DRIPSTONE_BLOCK));
+    public static final Block POLISHED_DRIPSTONE_STAIRS = registerBlock("polished_dripstone_stairs",
+            settings -> new StairBlock(Blocks.DRIPSTONE_BLOCK.defaultBlockState(), settings), BlockBehaviour.Properties.ofFullCopy(Blocks.DRIPSTONE_BLOCK));
+    public static final Block POLISHED_DRIPSTONE_WALL = registerBlock("polished_dripstone_wall",
+            WallBlock::new, BlockBehaviour.Properties.ofFullCopy(Blocks.DRIPSTONE_BLOCK));
+
     public static final Block AGED_BRICKS = registerBlock("aged_bricks",
             Block::new, BlockBehaviour.Properties.ofFullCopy(Blocks.BRICKS).sound(SoundType.NETHER_BRICKS));
     public static final Block AGED_BRICK_SLAB = registerBlock("aged_brick_slab",
@@ -51,6 +66,31 @@ public class ModBlocks {
             settings -> new StairBlock(ModBlocks.AGED_BRICKS.defaultBlockState(), settings), BlockBehaviour.Properties.ofFullCopy(ModBlocks.AGED_BRICKS));
     public static final Block AGED_BRICK_WALL = registerBlock("aged_brick_wall",
             WallBlock::new, BlockBehaviour.Properties.ofFullCopy(ModBlocks.AGED_BRICKS));
+
+    public static final Block STEEL_BLOCK = registerBlock("steel_block",
+            Block::new, BlockBehaviour.Properties.ofFullCopy(Blocks.IRON_BLOCK));
+    public static final Block STEEL_SLAB = registerBlock("steel_slab",
+            SlabBlock::new, BlockBehaviour.Properties.ofFullCopy(Blocks.IRON_BLOCK));
+    public static final Block RUSTED_STEEL = registerBlock("rusted_steel",
+            Block::new, BlockBehaviour.Properties.ofFullCopy(Blocks.IRON_BLOCK).mapColor(MapColor.TERRACOTTA_RED).strength(4.0F, 5.0F));
+    public static final Block RUSTED_STEEL_SLAB = registerBlock("rusted_steel_slab",
+            SlabBlock::new, BlockBehaviour.Properties.ofFullCopy(Blocks.IRON_BLOCK).mapColor(MapColor.TERRACOTTA_RED).strength(4.0F, 5.0F));
+    public static final Block STEEL_BEAM = registerBlock("steel_beam",
+            RotatedPillarBlock::new, BlockBehaviour.Properties.ofFullCopy(Blocks.IRON_BLOCK));
+    public static final Block RUSTED_STEEL_BEAM = registerBlock("rusted_steel_beam",
+            RotatedPillarBlock::new, BlockBehaviour.Properties.ofFullCopy(Blocks.IRON_BLOCK).mapColor(MapColor.TERRACOTTA_RED).strength(4.0F, 5.0F));
+    public static final Block STEEL_GRATE = registerBlock("steel_grate",
+            WaterloggedTransparentBlock::new, BlockBehaviour.Properties.ofFullCopy(Blocks.IRON_BLOCK).strength(3.0F, 6.0F).noOcclusion().sound(SoundType.COPPER_GRATE));
+    public static final Block RUSTED_STEEL_GRATE = registerBlock("rusted_steel_grate",
+            WaterloggedTransparentBlock::new, BlockBehaviour.Properties.ofFullCopy(Blocks.IRON_BLOCK).mapColor(MapColor.TERRACOTTA_RED).strength(2.5F, 5.0F).noOcclusion().sound(SoundType.COPPER_GRATE));
+    public static final Block STEEL_GRATE_SLAB = registerBlock("steel_grate_slab",
+            TransparentSlabBlock::new, BlockBehaviour.Properties.ofFullCopy(Blocks.IRON_BLOCK).strength(3.0F, 6.0F).noOcclusion().sound(SoundType.COPPER_GRATE));
+    public static final Block RUSTED_STEEL_GRATE_SLAB = registerBlock("rusted_steel_grate_slab",
+            TransparentSlabBlock::new, BlockBehaviour.Properties.ofFullCopy(Blocks.IRON_BLOCK).mapColor(MapColor.TERRACOTTA_RED).strength(2.5F, 5.0F).noOcclusion().sound(SoundType.COPPER_GRATE));
+    public static final Block STEEL_GRATE_STAIRS = registerBlock("steel_grate_stairs",
+            settings -> new TransparentStairBlock(ModBlocks.STEEL_GRATE.defaultBlockState(), settings), BlockBehaviour.Properties.ofFullCopy(ModBlocks.STEEL_GRATE));
+    public static final Block RUSTED_STEEL_GRATE_STAIRS = registerBlock("rusted_steel_grate_stairs",
+            settings -> new TransparentStairBlock(ModBlocks.RUSTED_STEEL_GRATE.defaultBlockState(), settings), BlockBehaviour.Properties.ofFullCopy(ModBlocks.RUSTED_STEEL_GRATE));
 
     public static final Block MULCH = registerBlock("mulch",
             Block::new, BlockBehaviour.Properties.of().mapColor(MapColor.WOOD).strength(0.5F).sound(SoundType.CROP));
@@ -76,17 +116,17 @@ public class ModBlocks {
     public static final Block WILLOW_BUTTON = registerBlock("willow_button",
             settings -> new ButtonBlock(BlockSetType.ACACIA, 30, settings), BlockBehaviour.Properties.ofFullCopy(Blocks.ACACIA_BUTTON));
     public static final Block WILLOW_PRESSURE_PLATE = registerBlock("willow_pressure_plate",
-            settings -> new PressurePlateBlock(BlockSetType.ACACIA, settings), BlockBehaviour.Properties.ofFullCopy(Blocks.ACACIA_PRESSURE_PLATE));
+            settings -> new PressurePlateBlock(BlockSetType.ACACIA, settings), BlockBehaviour.Properties.ofFullCopy(Blocks.ACACIA_PRESSURE_PLATE).mapColor(MapColor.COLOR_LIGHT_GRAY));
     public static final Block WILLOW_FENCE = registerBlock("willow_fence",
             FenceBlock::new, BlockBehaviour.Properties.ofFullCopy(ModBlocks.WILLOW_PLANKS));
     public static final Block WILLOW_FENCE_GATE = registerBlock("willow_fence_gate",
             settings -> new FenceGateBlock(WoodType.ACACIA, settings), BlockBehaviour.Properties.ofFullCopy(ModBlocks.WILLOW_PLANKS));
     public static final Block WILLOW_DOOR = registerBlock("willow_door",
-            settings -> new DoorBlock(BlockSetType.ACACIA, settings), BlockBehaviour.Properties.ofFullCopy(Blocks.ACACIA_DOOR));
+            settings -> new DoorBlock(BlockSetType.ACACIA, settings), BlockBehaviour.Properties.ofFullCopy(Blocks.ACACIA_DOOR).mapColor(MapColor.COLOR_LIGHT_GRAY));
     public static final Block WILLOW_TRAPDOOR = registerBlock("willow_trapdoor",
-            settings -> new TrapDoorBlock(BlockSetType.ACACIA, settings), BlockBehaviour.Properties.ofFullCopy(Blocks.ACACIA_DOOR));
+            settings -> new TrapDoorBlock(BlockSetType.ACACIA, settings), BlockBehaviour.Properties.ofFullCopy(Blocks.ACACIA_TRAPDOOR).mapColor(MapColor.COLOR_LIGHT_GRAY));
     public static final Block WILLOW_SHELF = registerBlock("willow_shelf",
-            ShelfBlock::new, BlockBehaviour.Properties.ofFullCopy(Blocks.ACACIA_SHELF));
+            ShelfBlock::new, BlockBehaviour.Properties.ofFullCopy(Blocks.ACACIA_SHELF).mapColor(MapColor.COLOR_LIGHT_GRAY));
 
     public static final Block WILLOW_LEAVES = registerBlock("willow_leaves",
             settings -> new TintedParticleLeavesBlock(0.01f, settings), BlockBehaviour.Properties.ofFullCopy(Blocks.ACACIA_LEAVES));
@@ -163,6 +203,13 @@ public class ModBlocks {
             output.accept(WILLOW_TRAPDOOR.asItem());
             output.accept(WILLOW_BUTTON.asItem());
             output.accept(WILLOW_PRESSURE_PLATE.asItem());
+            output.accept(DRIPSTONE_STAIRS.asItem());
+            output.accept(DRIPSTONE_SLAB.asItem());
+            output.accept(DRIPSTONE_WALL.asItem());
+            output.accept(POLISHED_DRIPSTONE.asItem());
+            output.accept(POLISHED_DRIPSTONE_STAIRS.asItem());
+            output.accept(POLISHED_DRIPSTONE_SLAB.asItem());
+            output.accept(POLISHED_DRIPSTONE_WALL.asItem());
             output.accept(MALACHITE.asItem());
             output.accept(MALACHITE_STAIRS.asItem());
             output.accept(MALACHITE_SLAB.asItem());
@@ -175,10 +222,25 @@ public class ModBlocks {
             output.accept(AGED_BRICK_STAIRS.asItem());
             output.accept(AGED_BRICK_SLAB.asItem());
             output.accept(AGED_BRICK_WALL.asItem());
+            output.accept(STEEL_BLOCK.asItem());
+            output.accept(STEEL_SLAB.asItem());
+            output.accept(STEEL_BEAM.asItem());
+            output.accept(STEEL_GRATE.asItem());
+            output.accept(STEEL_GRATE_STAIRS.asItem());
+            output.accept(STEEL_GRATE_SLAB.asItem());
+            output.accept(RUSTED_STEEL.asItem());
+            output.accept(RUSTED_STEEL_SLAB.asItem());
+            output.accept(RUSTED_STEEL_BEAM.asItem());
+            output.accept(RUSTED_STEEL_GRATE.asItem());
+            output.accept(RUSTED_STEEL_GRATE_STAIRS.asItem());
+            output.accept(RUSTED_STEEL_GRATE_SLAB.asItem());
             output.accept(BIG_FLOWER_POT.asItem());
         });
         CreativeModeTabEvents.modifyOutputEvent(CreativeModeTabs.NATURAL_BLOCKS).register(output -> {
             output.accept(MULCH.asItem());
+            output.accept(DRIPSTONE_STAIRS.asItem());
+            output.accept(DRIPSTONE_SLAB.asItem());
+            output.accept(DRIPSTONE_WALL.asItem());
             output.accept(MALACHITE.asItem());
             output.accept(MALACHITE_STAIRS.asItem());
             output.accept(MALACHITE_SLAB.asItem());

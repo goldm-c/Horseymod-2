@@ -1,6 +1,7 @@
 package chloe.horseymod.client.datagen;
 
 import chloe.horseymod.Horseymod2;
+import chloe.horseymod.blocks.ModBlockTags;
 import chloe.horseymod.blocks.ModBlocks;
 import net.fabricmc.fabric.api.datagen.v1.FabricPackOutput;
 import net.fabricmc.fabric.api.datagen.v1.provider.FabricTagsProvider;
@@ -15,12 +16,22 @@ import net.minecraft.world.level.block.Block;
 import java.util.concurrent.CompletableFuture;
 
 public class ModBlockTagsProvider extends FabricTagsProvider.BlockTagsProvider {
+
+
     public ModBlockTagsProvider(FabricPackOutput output, CompletableFuture<HolderLookup.Provider> registryLookupFuture)
     {
         super(output, registryLookupFuture);
     }
     @Override
     protected void addTags(HolderLookup.Provider registries) {
+        tag(ModBlockTags.STEEL_GRATES)
+                .add(ModBlocks.getRK(ModBlocks.STEEL_GRATE))
+                .add(ModBlocks.getRK(ModBlocks.RUSTED_STEEL_GRATE))
+                .add(ModBlocks.getRK(ModBlocks.STEEL_GRATE_SLAB))
+                .add(ModBlocks.getRK(ModBlocks.RUSTED_STEEL_GRATE_SLAB))
+                .add(ModBlocks.getRK(ModBlocks.STEEL_GRATE_STAIRS))
+                .add(ModBlocks.getRK(ModBlocks.RUSTED_STEEL_GRATE_STAIRS));
+
         tag(BlockTags.MINEABLE_WITH_PICKAXE)
                 .add(ModBlocks.getRK(ModBlocks.MALACHITE))
                 .add(ModBlocks.getRK(ModBlocks.MALACHITE_SLAB))
@@ -30,10 +41,29 @@ public class ModBlockTagsProvider extends FabricTagsProvider.BlockTagsProvider {
                 .add(ModBlocks.getRK(ModBlocks.POLISHED_MALACHITE_SLAB))
                 .add(ModBlocks.getRK(ModBlocks.POLISHED_MALACHITE_STAIRS))
                 .add(ModBlocks.getRK(ModBlocks.POLISHED_MALACHITE_WALL))
+                .add(ModBlocks.getRK(ModBlocks.DRIPSTONE_SLAB))
+                .add(ModBlocks.getRK(ModBlocks.DRIPSTONE_STAIRS))
+                .add(ModBlocks.getRK(ModBlocks.DRIPSTONE_WALL))
+                .add(ModBlocks.getRK(ModBlocks.POLISHED_DRIPSTONE))
+                .add(ModBlocks.getRK(ModBlocks.POLISHED_DRIPSTONE_SLAB))
+                .add(ModBlocks.getRK(ModBlocks.POLISHED_DRIPSTONE_STAIRS))
+                .add(ModBlocks.getRK(ModBlocks.POLISHED_DRIPSTONE_WALL))
                 .add(ModBlocks.getRK(ModBlocks.AGED_BRICKS))
                 .add(ModBlocks.getRK(ModBlocks.AGED_BRICK_SLAB))
                 .add(ModBlocks.getRK(ModBlocks.AGED_BRICK_STAIRS))
                 .add(ModBlocks.getRK(ModBlocks.AGED_BRICK_WALL))
+                .add(ModBlocks.getRK(ModBlocks.STEEL_BLOCK))
+                .add(ModBlocks.getRK(ModBlocks.RUSTED_STEEL))
+                .add(ModBlocks.getRK(ModBlocks.STEEL_SLAB))
+                .add(ModBlocks.getRK(ModBlocks.RUSTED_STEEL_SLAB))
+                .add(ModBlocks.getRK(ModBlocks.STEEL_BEAM))
+                .add(ModBlocks.getRK(ModBlocks.RUSTED_STEEL_BEAM))
+                .add(ModBlocks.getRK(ModBlocks.STEEL_GRATE))
+                .add(ModBlocks.getRK(ModBlocks.RUSTED_STEEL_GRATE))
+                .add(ModBlocks.getRK(ModBlocks.STEEL_GRATE_SLAB))
+                .add(ModBlocks.getRK(ModBlocks.RUSTED_STEEL_GRATE_SLAB))
+                .add(ModBlocks.getRK(ModBlocks.STEEL_GRATE_STAIRS))
+                .add(ModBlocks.getRK(ModBlocks.RUSTED_STEEL_GRATE_STAIRS))
                 .add(ModBlocks.getRK(ModBlocks.BIG_FLOWER_POT));
         tag(BlockTags.MINEABLE_WITH_AXE)
                 .add(ModBlocks.getRK(ModBlocks.WILLOW_LOG))
@@ -78,7 +108,11 @@ public class ModBlockTagsProvider extends FabricTagsProvider.BlockTagsProvider {
         tag(BlockTags.SLABS)
                 .add(ModBlocks.getRK(ModBlocks.MALACHITE_SLAB))
                 .add(ModBlocks.getRK(ModBlocks.POLISHED_MALACHITE_SLAB))
-                .add(ModBlocks.getRK(ModBlocks.AGED_BRICK_SLAB));
+                .add(ModBlocks.getRK(ModBlocks.DRIPSTONE_SLAB))
+                .add(ModBlocks.getRK(ModBlocks.POLISHED_DRIPSTONE_SLAB))
+                .add(ModBlocks.getRK(ModBlocks.AGED_BRICK_SLAB))
+                .add(ModBlocks.getRK(ModBlocks.STEEL_GRATE_SLAB))
+                .add(ModBlocks.getRK(ModBlocks.RUSTED_STEEL_GRATE_SLAB));
 
         tag(BlockTags.WOODEN_SLABS)
                 .add(ModBlocks.getRK(ModBlocks.WILLOW_SLAB));
@@ -86,7 +120,11 @@ public class ModBlockTagsProvider extends FabricTagsProvider.BlockTagsProvider {
         tag(BlockTags.STAIRS)
                 .add(ModBlocks.getRK(ModBlocks.MALACHITE_STAIRS))
                 .add(ModBlocks.getRK(ModBlocks.POLISHED_MALACHITE_STAIRS))
-                .add(ModBlocks.getRK(ModBlocks.AGED_BRICK_STAIRS));
+                .add(ModBlocks.getRK(ModBlocks.DRIPSTONE_STAIRS))
+                .add(ModBlocks.getRK(ModBlocks.POLISHED_DRIPSTONE_STAIRS))
+                .add(ModBlocks.getRK(ModBlocks.AGED_BRICK_STAIRS))
+                .add(ModBlocks.getRK(ModBlocks.STEEL_GRATE_STAIRS))
+                .add(ModBlocks.getRK(ModBlocks.RUSTED_STEEL_GRATE_STAIRS));
 
         tag(BlockTags.WOODEN_STAIRS)
                 .add(ModBlocks.getRK(ModBlocks.WILLOW_STAIRS));
@@ -94,6 +132,8 @@ public class ModBlockTagsProvider extends FabricTagsProvider.BlockTagsProvider {
         tag(BlockTags.WALLS)
                 .add(ModBlocks.getRK(ModBlocks.MALACHITE_WALL))
                 .add(ModBlocks.getRK(ModBlocks.POLISHED_MALACHITE_WALL))
+                .add(ModBlocks.getRK(ModBlocks.DRIPSTONE_WALL))
+                .add(ModBlocks.getRK(ModBlocks.POLISHED_DRIPSTONE_WALL))
                 .add(ModBlocks.getRK(ModBlocks.AGED_BRICK_WALL));
 
         tag(BlockTags.WOODEN_FENCES)

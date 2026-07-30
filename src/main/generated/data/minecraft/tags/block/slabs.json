@@ -2,6 +2,10 @@
   "values": [
     "horseymod-2:malachite_slab",
     "horseymod-2:polished_malachite_slab",
-    "horseymod-2:aged_brick_slab"
+    "horseymod-2:dripstone_slab",
+    "horseymod-2:polished_dripstone_slab",
+    "horseymod-2:aged_brick_slab",
+    "horseymod-2:steel_grate_slab",
+    "horseymod-2:rusted_steel_grate_slab"
   ]
 }

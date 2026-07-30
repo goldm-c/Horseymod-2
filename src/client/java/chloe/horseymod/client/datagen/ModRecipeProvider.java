@@ -4,6 +4,7 @@ import chloe.horseymod.blocks.ModBlocks;
 import net.fabricmc.fabric.api.datagen.v1.FabricPackOutput;
 import net.fabricmc.fabric.api.datagen.v1.provider.FabricRecipeProvider;
 import net.minecraft.core.HolderLookup;
+import net.minecraft.data.BlockFamily;
 import net.minecraft.data.recipes.RecipeCategory;
 import net.minecraft.data.recipes.RecipeOutput;
 import net.minecraft.data.recipes.RecipeProvider;
@@ -69,6 +70,20 @@ public class ModRecipeProvider extends FabricRecipeProvider {
                         .save(recipeOutput);
                 wall(RecipeCategory.BUILDING_BLOCKS, ModBlocks.POLISHED_MALACHITE_WALL, ModBlocks.POLISHED_MALACHITE);
 
+                slab(RecipeCategory.BUILDING_BLOCKS, ModBlocks.DRIPSTONE_SLAB, Blocks.DRIPSTONE_BLOCK);
+                stairBuilder(ModBlocks.DRIPSTONE_STAIRS, Ingredient.of(Blocks.DRIPSTONE_BLOCK))
+                        .unlockedBy(getHasName(Blocks.DRIPSTONE_BLOCK), has(Blocks.DRIPSTONE_BLOCK))
+                        .save(recipeOutput);
+                wall(RecipeCategory.BUILDING_BLOCKS, ModBlocks.DRIPSTONE_WALL, Blocks.DRIPSTONE_BLOCK);
+
+                polishedBuilder(RecipeCategory.BUILDING_BLOCKS, ModBlocks.POLISHED_DRIPSTONE, Ingredient.of(Blocks.DRIPSTONE_BLOCK));
+
+                slab(RecipeCategory.BUILDING_BLOCKS, ModBlocks.POLISHED_DRIPSTONE_SLAB, ModBlocks.POLISHED_DRIPSTONE);
+                stairBuilder(ModBlocks.POLISHED_DRIPSTONE_STAIRS, Ingredient.of(ModBlocks.POLISHED_DRIPSTONE))
+                        .unlockedBy(getHasName(ModBlocks.POLISHED_DRIPSTONE), has(ModBlocks.POLISHED_DRIPSTONE))
+                        .save(recipeOutput);
+                wall(RecipeCategory.BUILDING_BLOCKS, ModBlocks.POLISHED_DRIPSTONE_WALL, ModBlocks.POLISHED_DRIPSTONE);
+
                 shaped(RecipeCategory.BUILDING_BLOCKS, ModBlocks.BIG_FLOWER_POT, 1)
                         .pattern("b b")
                         .pattern("b#b")
@@ -77,6 +92,65 @@ public class ModRecipeProvider extends FabricRecipeProvider {
                         .define('#', ItemTags.DIRT)
                         .unlockedBy(getHasName(Items.BRICK), has(Items.BRICK))
                         .save(output);
+
+                oreSmelting(
+                        List.of(Items.IRON_INGOT),
+                        RecipeCategory.BUILDING_BLOCKS, // Category
+                        CookingBookCategory.BLOCKS, // Category
+                        ModBlocks.STEEL_BLOCK, // Output
+                        0.1f, // Experience
+                        300, // Cooking time
+                        "steel_block" // group
+                );
+                oreBlasting(
+                        List.of(Items.IRON_INGOT),
+                        RecipeCategory.BUILDING_BLOCKS, // Category
+                        CookingBookCategory.BLOCKS, // Category
+                        ModBlocks.STEEL_BLOCK, // Output
+                        0.1f, // Experience
+                        100, // Cooking time
+                        "steel_block" // group
+                );
+
+                shaped(RecipeCategory.BUILDING_BLOCKS, ModBlocks.STEEL_BEAM, 2)
+                        .pattern("s")
+                        .pattern("s")
+                        .define('s', (ItemLike) ModBlocks.STEEL_BLOCK)
+                        .unlockedBy(getHasName(ModBlocks.STEEL_BLOCK), has(ModBlocks.STEEL_BLOCK))
+                        .save(output);
+
+                shaped(RecipeCategory.BUILDING_BLOCKS, ModBlocks.STEEL_GRATE, 4)
+                        .pattern(" s ")
+                        .pattern("s s")
+                        .pattern(" s ")
+                        .define('s', (ItemLike) ModBlocks.STEEL_BLOCK)
+                        .unlockedBy(getHasName(ModBlocks.STEEL_BLOCK), has(ModBlocks.STEEL_BLOCK))
+                        .save(output);
+
+                shaped(RecipeCategory.BUILDING_BLOCKS, ModBlocks.RUSTED_STEEL_BEAM, 2)
+                        .pattern("s")
+                        .pattern("s")
+                        .define('s', (ItemLike) ModBlocks.RUSTED_STEEL)
+                        .unlockedBy(getHasName(ModBlocks.RUSTED_STEEL), has(ModBlocks.RUSTED_STEEL))
+                        .save(output);
+
+                shaped(RecipeCategory.BUILDING_BLOCKS, ModBlocks.RUSTED_STEEL_GRATE, 4)
+                        .pattern(" s ")
+                        .pattern("s s")
+                        .pattern(" s ")
+                        .define('s', (ItemLike) ModBlocks.RUSTED_STEEL)
+                        .unlockedBy(getHasName(ModBlocks.RUSTED_STEEL), has(ModBlocks.RUSTED_STEEL))
+                        .save(output);
+                slab(RecipeCategory.BUILDING_BLOCKS, ModBlocks.STEEL_SLAB, ModBlocks.STEEL_BLOCK);
+                slab(RecipeCategory.BUILDING_BLOCKS, ModBlocks.STEEL_GRATE_SLAB, ModBlocks.STEEL_GRATE);
+                stairBuilder(ModBlocks.STEEL_GRATE_STAIRS, Ingredient.of(ModBlocks.STEEL_GRATE))
+                        .unlockedBy(getHasName(ModBlocks.STEEL_GRATE), has(ModBlocks.STEEL_GRATE))
+                        .save(recipeOutput);
+                slab(RecipeCategory.BUILDING_BLOCKS, ModBlocks.RUSTED_STEEL_SLAB, ModBlocks.RUSTED_STEEL);
+                slab(RecipeCategory.BUILDING_BLOCKS, ModBlocks.RUSTED_STEEL_GRATE_SLAB, ModBlocks.RUSTED_STEEL_GRATE);
+                stairBuilder(ModBlocks.RUSTED_STEEL_GRATE_STAIRS, Ingredient.of(ModBlocks.RUSTED_STEEL_GRATE))
+                        .unlockedBy(getHasName(ModBlocks.RUSTED_STEEL_GRATE), has(ModBlocks.RUSTED_STEEL_GRATE))
+                        .save(recipeOutput);
 
                 shaped(RecipeCategory.DECORATIONS, ModBlocks.MULCH, 2)
                         .pattern(" / ")
@@ -91,6 +165,33 @@ public class ModRecipeProvider extends FabricRecipeProvider {
                         .requires(ModBlocks.CATTAILS)
                         .unlockedBy(getHasName(ModBlocks.CATTAILS), has(ModBlocks.CATTAILS))
                         .save(output);
+
+                stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.MALACHITE_STAIRS, ModBlocks.MALACHITE);
+                stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.MALACHITE_WALL, ModBlocks.MALACHITE);
+                stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.MALACHITE_SLAB, ModBlocks.MALACHITE, 2);
+                stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.POLISHED_MALACHITE, ModBlocks.MALACHITE);
+                stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.POLISHED_MALACHITE_STAIRS, ModBlocks.MALACHITE);
+                stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.POLISHED_MALACHITE_WALL, ModBlocks.MALACHITE);
+                stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.POLISHED_MALACHITE_SLAB, ModBlocks.MALACHITE, 2);
+                stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.POLISHED_MALACHITE_STAIRS, ModBlocks.POLISHED_MALACHITE);
+                stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.POLISHED_MALACHITE_WALL, ModBlocks.POLISHED_MALACHITE);
+                stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.POLISHED_MALACHITE_SLAB, ModBlocks.POLISHED_MALACHITE, 2);
+
+                stonecutterResultFromBase(RecipeCategory.DECORATIONS, Blocks.POINTED_DRIPSTONE, Blocks.DRIPSTONE_BLOCK, 4);
+                stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.DRIPSTONE_STAIRS, Blocks.DRIPSTONE_BLOCK);
+                stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.DRIPSTONE_WALL, Blocks.DRIPSTONE_BLOCK);
+                stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.DRIPSTONE_SLAB, Blocks.DRIPSTONE_BLOCK, 2);
+                stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.POLISHED_DRIPSTONE, Blocks.DRIPSTONE_BLOCK);
+                stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.POLISHED_DRIPSTONE_STAIRS, Blocks.DRIPSTONE_BLOCK);
+                stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.POLISHED_DRIPSTONE_WALL, Blocks.DRIPSTONE_BLOCK);
+                stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.POLISHED_DRIPSTONE_SLAB, Blocks.DRIPSTONE_BLOCK, 2);
+                stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.POLISHED_DRIPSTONE_STAIRS, ModBlocks.POLISHED_DRIPSTONE);
+                stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.POLISHED_DRIPSTONE_WALL, ModBlocks.POLISHED_DRIPSTONE);
+                stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.POLISHED_DRIPSTONE_SLAB, ModBlocks.POLISHED_DRIPSTONE, 2);
+
+                stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.AGED_BRICK_STAIRS, ModBlocks.AGED_BRICKS);
+                stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.AGED_BRICK_WALL, ModBlocks.AGED_BRICKS);
+                stonecutterResultFromBase(RecipeCategory.BUILDING_BLOCKS, ModBlocks.AGED_BRICK_SLAB, ModBlocks.AGED_BRICKS, 2);
             }
         };
     }

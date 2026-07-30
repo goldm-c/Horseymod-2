@@ -2,6 +2,10 @@
   "values": [
     "horseymod-2:malachite_stairs",
     "horseymod-2:polished_malachite_stairs",
-    "horseymod-2:aged_brick_stairs"
+    "horseymod-2:dripstone_stairs",
+    "horseymod-2:polished_dripstone_stairs",
+    "horseymod-2:aged_brick_stairs",
+    "horseymod-2:steel_grate_stairs",
+    "horseymod-2:rusted_steel_grate_stairs"
   ]
 }

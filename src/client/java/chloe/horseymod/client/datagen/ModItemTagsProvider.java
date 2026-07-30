@@ -71,6 +71,8 @@ public class ModItemTagsProvider extends FabricTagsProvider.ItemTagsProvider {
         tag(ItemTags.WALLS)
                 .add(ModItems.getRK(ModBlocks.AGED_BRICK_WALL.asItem()))
                 .add(ModItems.getRK(ModBlocks.MALACHITE_WALL.asItem()))
-                .add(ModItems.getRK(ModBlocks.POLISHED_MALACHITE_WALL.asItem()));
+                .add(ModItems.getRK(ModBlocks.POLISHED_MALACHITE_WALL.asItem()))
+                .add(ModItems.getRK(ModBlocks.DRIPSTONE_WALL.asItem()))
+                .add(ModItems.getRK(ModBlocks.POLISHED_DRIPSTONE_WALL.asItem()));
     }
 }

@@ -15,5 +15,6 @@ public class Horseymod2Client implements ClientModInitializer {
 		// This entrypoint is suitable for setting up client-specific logic, such as rendering.
 		BlockColorRegistry.register(List.of((BlockTintSource) state -> ARGB.opaque(0xA0FF60)), ModBlocks.WILLOW_LEAVES);
 		BlockColorRegistry.register(List.of((BlockTintSource) state -> ARGB.opaque(0xA0FF60)), ModBlocks.WILLOW_VINES);
+		
 	}
 }

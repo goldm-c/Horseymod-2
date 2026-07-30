@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=x": {
+      "model": "horseymod-2:block/steel_beam",
+      "x": 90,
+      "y": 90
+    },
+    "axis=y": {
+      "model": "horseymod-2:block/steel_beam"
+    },
+    "axis=z": {
+      "model": "horseymod-2:block/steel_beam",
+      "x": 90
+    }
+  }
+}

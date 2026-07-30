@@ -2,6 +2,8 @@
   "values": [
     "horseymod-2:malachite_wall",
     "horseymod-2:polished_malachite_wall",
+    "horseymod-2:dripstone_wall",
+    "horseymod-2:polished_dripstone_wall",
     "horseymod-2:aged_brick_wall"
   ]
 }

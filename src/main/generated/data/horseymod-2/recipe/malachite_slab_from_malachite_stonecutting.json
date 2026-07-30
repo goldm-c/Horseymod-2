@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "horseymod-2:malachite",
+  "result": {
+    "count": 2,
+    "id": "horseymod-2:malachite_slab"
+  }
+}

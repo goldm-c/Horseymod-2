@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "horseymod-2:block/steel_grate_slab"
+    },
+    "type=double": {
+      "model": "horseymod-2:block/steel_grate"
+    },
+    "type=top": {
+      "model": "horseymod-2:block/steel_grate_slab_top"
+    }
+  }
+}

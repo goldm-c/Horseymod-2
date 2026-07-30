@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "horseymod-2:block/rusted_steel_slab"
+    },
+    "type=double": {
+      "model": "horseymod-2:block/rusted_steel_slab_full"
+    },
+    "type=top": {
+      "model": "horseymod-2:block/rusted_steel_slab_top"
+    }
+  }
+}
