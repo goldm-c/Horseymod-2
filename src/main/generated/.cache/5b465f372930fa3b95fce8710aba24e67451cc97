@@ -1,10 +1,12 @@
 // 26.2	-999999999-01-01T00:00:00	horseymod 2/Tags for minecraft:item
 94795c4a2efa9b9fbdd42d055b20e71fbfaa3f35 data/horseymod-2/tags/item/willow_logs.json
+087a5ef8a1144aca3402887c4686a56e8f51fbc0 data/minecraft/tags/item/boats.json
+fdde554487e23a8843505ccd1a6ed83b4186262e data/minecraft/tags/item/chest_boats.json
 45126b5a8a1198c207391cae8152dc0bb3f43cca data/minecraft/tags/item/fence_gates.json
 f7cac51aefd7e563c128d2131e76ead0451ceef3 data/minecraft/tags/item/logs_that_burn.json
 cad87f3a9716235e0d0dcd1f15360ecf179cc1eb data/minecraft/tags/item/planks.json
 9142654233b26acea233b2131bebb7b4c0853ccb data/minecraft/tags/item/saplings.json
-9294f5051bb4eba4ad4e765a15e597d395a2199f data/minecraft/tags/item/walls.json
+d7944be54fe6ebc4aeb37dcfd632503e79d67f94 data/minecraft/tags/item/walls.json
 acf9dbdb2f93a942dda646ca0463cbe58f780d7a data/minecraft/tags/item/wooden_buttons.json
 08b02006e58b04ae683aed5e645b691d8938394f data/minecraft/tags/item/wooden_doors.json
 072965f6054053d72760fccf879a0b78c3077282 data/minecraft/tags/item/wooden_fences.json

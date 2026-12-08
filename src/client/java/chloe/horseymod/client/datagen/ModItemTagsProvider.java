@@ -72,7 +72,17 @@ public class ModItemTagsProvider extends FabricTagsProvider.ItemTagsProvider {
                 .add(ModItems.getRK(ModBlocks.AGED_BRICK_WALL.asItem()))
                 .add(ModItems.getRK(ModBlocks.MALACHITE_WALL.asItem()))
                 .add(ModItems.getRK(ModBlocks.POLISHED_MALACHITE_WALL.asItem()))
+                .add(ModItems.getRK(ModBlocks.MALACHITE_BRICK_WALL.asItem()))
                 .add(ModItems.getRK(ModBlocks.DRIPSTONE_WALL.asItem()))
-                .add(ModItems.getRK(ModBlocks.POLISHED_DRIPSTONE_WALL.asItem()));
+                .add(ModItems.getRK(ModBlocks.POLISHED_DRIPSTONE_WALL.asItem()))
+                .add(ModItems.getRK(ModBlocks.DRIPSTONE_BRICK_WALL.asItem()))
+                .add(ModItems.getRK(ModBlocks.SALT_WALL.asItem()))
+                .add(ModItems.getRK(ModBlocks.POLISHED_SALT_WALL.asItem()))
+                .add(ModItems.getRK(ModBlocks.SALT_BRICK_WALL.asItem()));
+
+        tag(ItemTags.BOATS)
+                .add(ModItems.getRK(ModItems.WILLOW_BOAT));
+        tag(ItemTags.CHEST_BOATS)
+                .add(ModItems.getRK(ModItems.WILLOW_CHEST_BOAT));
     }
 }

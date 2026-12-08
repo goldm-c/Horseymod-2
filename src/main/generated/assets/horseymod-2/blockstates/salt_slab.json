@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "horseymod-2:block/salt_slab"
+    },
+    "type=double": {
+      "model": "horseymod-2:block/salt_block"
+    },
+    "type=top": {
+      "model": "horseymod-2:block/salt_slab_top"
+    }
+  }
+}

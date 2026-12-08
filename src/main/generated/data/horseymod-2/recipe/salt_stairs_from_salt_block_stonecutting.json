@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "horseymod-2:salt_block",
+  "result": {
+    "id": "horseymod-2:salt_stairs"
+  }
+}

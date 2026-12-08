@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/outer_stairs",
+  "textures": {
+    "bottom": "horseymod-2:block/dripstone_bricks",
+    "side": "horseymod-2:block/dripstone_bricks",
+    "top": "horseymod-2:block/dripstone_bricks"
+  }
+}

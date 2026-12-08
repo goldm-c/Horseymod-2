@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_dripstone_bricks": {
+      "conditions": {
+        "items": [
+          {
+            "items": "horseymod-2:dripstone_bricks"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "horseymod-2:dripstone_brick_wall"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_dripstone_bricks"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "horseymod-2:dripstone_brick_wall"
+    ]
+  }
+}

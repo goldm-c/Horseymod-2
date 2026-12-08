@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "horseymod-2:malachite",
+  "result": {
+    "id": "horseymod-2:malachite_bricks"
+  }
+}

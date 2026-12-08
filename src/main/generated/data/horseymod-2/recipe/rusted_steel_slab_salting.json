@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "group": "oxidise_with_salt",
+  "ingredients": [
+    "horseymod-2:steel_slab",
+    "horseymod-2:salt"
+  ],
+  "result": {
+    "id": "horseymod-2:rusted_steel_slab"
+  }
+}

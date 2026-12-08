@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "horseymod-2:polished_salt",
+  "result": {
+    "id": "horseymod-2:salt_brick_wall"
+  }
+}

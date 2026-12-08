@@ -2,12 +2,14 @@ package chloe.horseymod.items;
 
 import chloe.horseymod.Horseymod2;
 import chloe.horseymod.blocks.ModBlocks;
+import chloe.horseymod.entities.ModEntities;
 import net.fabricmc.fabric.api.creativetab.v1.CreativeModeTabEvents;
 import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.Identifier;
 import net.minecraft.resources.ResourceKey;
+import net.minecraft.world.item.BoatItem;
 import net.minecraft.world.item.CreativeModeTabs;
 import net.minecraft.world.item.Item;
 
@@ -18,6 +20,12 @@ public class ModItems {
         return BuiltInRegistries.ITEM.getResourceKey(item).get();
     }
 
+    public static final Item WILLOW_BOAT = registerItem("willow_boat",
+            properties -> new BoatItem(ModEntities.WILLOW_BOAT, properties.stacksTo(1)));
+    public static final Item WILLOW_CHEST_BOAT = registerItem("willow_chest_boat",
+            properties -> new BoatItem(ModEntities.WILLOW_CHEST_BOAT, properties.stacksTo(1)));
+    public static final Item SALT = registerItem("salt", Item::new);
+
     private static Item registerItem(String name, Function<Item.Properties, Item> function) {
         return Registry.register(BuiltInRegistries.ITEM, Identifier.fromNamespaceAndPath(Horseymod2.MOD_ID, name),
                 function.apply(new Item.Properties().setId(ResourceKey.create(Registries.ITEM, Identifier.fromNamespaceAndPath(Horseymod2.MOD_ID, name)))));
@@ -25,6 +33,14 @@ public class ModItems {
 
     public static void registerModItems() {
         Horseymod2.LOGGER.info("Registering Mod Items for " + Horseymod2.MOD_ID);
+
+        CreativeModeTabEvents.modifyOutputEvent(CreativeModeTabs.TOOLS_AND_UTILITIES).register(output -> {
+            output.accept(WILLOW_BOAT);
+            output.accept(WILLOW_CHEST_BOAT);
+        });
+        CreativeModeTabEvents.modifyOutputEvent(CreativeModeTabs.INGREDIENTS).register(output -> {
+            output.accept(SALT);
+        });
 
     }
 }

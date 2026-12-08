@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "tables",
+  "key": {
+    "/": "minecraft:stick",
+    "w": "minecraft:spruce_planks"
+  },
+  "pattern": [
+    "www",
+    "/ /",
+    "/ /"
+  ],
+  "result": {
+    "id": "horseymod-2:spruce_table"
+  }
+}

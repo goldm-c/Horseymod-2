@@ -11,6 +11,10 @@
     "horseymod-2:willow_button",
     "horseymod-2:willow_pressure_plate",
     "horseymod-2:willow_fence",
-    "horseymod-2:willow_fence_gate"
+    "horseymod-2:willow_fence_gate",
+    {
+      "id": "#horseymod-2:tables",
+      "required": false
+    }
   ]
 }

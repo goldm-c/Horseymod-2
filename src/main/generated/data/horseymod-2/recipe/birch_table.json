@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "tables",
+  "key": {
+    "/": "minecraft:stick",
+    "w": "minecraft:birch_planks"
+  },
+  "pattern": [
+    "www",
+    "/ /",
+    "/ /"
+  ],
+  "result": {
+    "id": "horseymod-2:birch_table"
+  }
+}

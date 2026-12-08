@@ -16,6 +16,7 @@ repositories {
 
 loom {
 	splitEnvironmentSourceSets()
+	accessWidenerPath = file("src/main/resources/horseymod-2.classtweaker")
 
 	mods {
 		"horseymod-2" {

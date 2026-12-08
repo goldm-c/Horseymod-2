@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "minecraft:dripstone_block",
+  "result": {
+    "id": "horseymod-2:dripstone_brick_stairs"
+  }
+}

@@ -32,6 +32,7 @@
 			"environment": "client"
 		}
 	],
+	"accessWidener": "horseymod-2.classtweaker",
 	"depends": {
 		"fabricloader": ">=0.19.3",
 		"minecraft": "~26.2",

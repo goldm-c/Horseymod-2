@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "horseymod-2:polished_dripstone",
+  "result": {
+    "id": "horseymod-2:dripstone_bricks"
+  }
+}

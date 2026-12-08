@@ -1,8 +1,0 @@
-{
-  "parent": "minecraft:block/slab_top",
-  "textures": {
-    "bottom": "horseymod-2:block/polished_malachite",
-    "side": "horseymod-2:block/polished_malachite",
-    "top": "horseymod-2:block/polished_malachite"
-  }
-}
