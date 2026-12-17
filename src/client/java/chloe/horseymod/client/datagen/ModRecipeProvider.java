@@ -76,21 +76,51 @@ public class ModRecipeProvider extends FabricRecipeProvider {
                 tableBuilder(ModBlocks.PALE_OAK_TABLE, Blocks.PALE_OAK_PLANKS);
                 tableBuilder(ModBlocks.WILLOW_TABLE, ModBlocks.WILLOW_PLANKS);
                 planksFromLog(ModBlocks.WILLOW_PLANKS, ModItemTags.WILLOW_LOGS, 4);
-                slab(RecipeCategory.BUILDING_BLOCKS, ModBlocks.WILLOW_SLAB, ModBlocks.WILLOW_PLANKS);
+                slabBuilder(RecipeCategory.BUILDING_BLOCKS, ModBlocks.WILLOW_SLAB, Ingredient.of(ModBlocks.WILLOW_PLANKS))
+                        .unlockedBy(getHasName(ModBlocks.WILLOW_PLANKS), has(ModBlocks.WILLOW_PLANKS))
+                        .group("wooden_slab")
+                        .save(recipeOutput);
                 stairBuilder(ModBlocks.WILLOW_STAIRS, Ingredient.of(ModBlocks.WILLOW_PLANKS))
                         .unlockedBy(getHasName(ModBlocks.WILLOW_PLANKS), has(ModBlocks.WILLOW_PLANKS))
+                        .group("wooden_stairs")
                         .save(recipeOutput);
-                buttonBuilder(ModBlocks.WILLOW_BUTTON, Ingredient.of(ModBlocks.WILLOW_PLANKS));
-                pressurePlateBuilder(RecipeCategory.REDSTONE, ModBlocks.WILLOW_PRESSURE_PLATE, Ingredient.of(ModBlocks.WILLOW_PLANKS));
-                fenceBuilder(ModBlocks.WILLOW_FENCE, Ingredient.of(ModBlocks.WILLOW_PLANKS));
-                fenceGateBuilder(ModBlocks.WILLOW_FENCE_GATE, Ingredient.of(ModBlocks.WILLOW_PLANKS));
-                doorBuilder(ModBlocks.WILLOW_DOOR, Ingredient.of(ModBlocks.WILLOW_PLANKS));
-                trapdoorBuilder(ModBlocks.WILLOW_TRAPDOOR, Ingredient.of(ModBlocks.WILLOW_PLANKS));
+
+                buttonBuilder(ModBlocks.WILLOW_BUTTON, Ingredient.of(ModBlocks.WILLOW_PLANKS))
+                        .unlockedBy(getHasName(ModBlocks.WILLOW_PLANKS), has(ModBlocks.WILLOW_PLANKS))
+                        .group("wooden_button")
+                        .save(recipeOutput);
+                pressurePlateBuilder(RecipeCategory.REDSTONE, ModBlocks.WILLOW_PRESSURE_PLATE, Ingredient.of(ModBlocks.WILLOW_PLANKS))
+                        .unlockedBy(getHasName(ModBlocks.WILLOW_PLANKS), has(ModBlocks.WILLOW_PLANKS))
+                        .group("wooden_pressure_plate")
+                        .save(recipeOutput);
+                fenceBuilder(ModBlocks.WILLOW_FENCE, Ingredient.of(ModBlocks.WILLOW_PLANKS))
+                        .unlockedBy(getHasName(ModBlocks.WILLOW_PLANKS), has(ModBlocks.WILLOW_PLANKS))
+                        .group("wooden_fence")
+                        .save(recipeOutput);
+                fenceGateBuilder(ModBlocks.WILLOW_FENCE_GATE, Ingredient.of(ModBlocks.WILLOW_PLANKS))
+                        .unlockedBy(getHasName(ModBlocks.WILLOW_PLANKS), has(ModBlocks.WILLOW_PLANKS))
+                        .group("wooden_fence_gate")
+                        .save(recipeOutput);
+                doorBuilder(ModBlocks.WILLOW_DOOR, Ingredient.of(ModBlocks.WILLOW_PLANKS))
+                        .unlockedBy(getHasName(ModBlocks.WILLOW_PLANKS), has(ModBlocks.WILLOW_PLANKS))
+                        .group("wooden_door")
+                        .save(recipeOutput);
+                trapdoorBuilder(ModBlocks.WILLOW_TRAPDOOR, Ingredient.of(ModBlocks.WILLOW_PLANKS))
+                        .unlockedBy(getHasName(ModBlocks.WILLOW_PLANKS), has(ModBlocks.WILLOW_PLANKS))
+                        .group("wooden_trapdoor")
+                        .save(recipeOutput);
                 shelf(ModBlocks.WILLOW_SHELF, ModBlocks.STRIPPED_WILLOW_LOG);
-                signBuilder(ModItems.WILLOW_SIGN, Ingredient.of(ModBlocks.WILLOW_PLANKS));
-                hangingSignBuilder(ModItems.WILLOW_HANGING_SIGN, Ingredient.of(ModBlocks.STRIPPED_WILLOW_LOG));
+                signBuilder(ModItems.WILLOW_SIGN, Ingredient.of(ModBlocks.WILLOW_PLANKS))
+                        .unlockedBy(getHasName(ModBlocks.WILLOW_PLANKS), has(ModBlocks.WILLOW_PLANKS))
+                        .group("wooden_sign")
+                        .save(recipeOutput);
+                hangingSignBuilder(ModItems.WILLOW_HANGING_SIGN, Ingredient.of(ModBlocks.STRIPPED_WILLOW_LOG))
+                        .unlockedBy(getHasName(ModBlocks.STRIPPED_WILLOW_LOG), has(ModBlocks.STRIPPED_WILLOW_LOG))
+                        .group("wooden_hanging_sign")
+                        .save(recipeOutput);
+
                 woodenBoat(ModItems.WILLOW_BOAT, ModBlocks.WILLOW_PLANKS);
-                chestBoat(ModItems.WILLOW_CHEST_BOAT, ModBlocks.STRIPPED_WILLOW_LOG);
+                chestBoat(ModItems.WILLOW_CHEST_BOAT, ModItems.WILLOW_BOAT);
                 oreSmelting(
                         List.of(Blocks.BRICKS),
                         RecipeCategory.BUILDING_BLOCKS, // Category

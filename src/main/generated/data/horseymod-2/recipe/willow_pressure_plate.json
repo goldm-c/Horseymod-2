@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "group": "wooden_pressure_plate",
+  "key": {
+    "#": "horseymod-2:willow_planks"
+  },
+  "pattern": [
+    "##"
+  ],
+  "result": {
+    "id": "horseymod-2:willow_pressure_plate"
+  }
+}

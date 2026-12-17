@@ -3,7 +3,7 @@
   "group": "chest_boat",
   "ingredients": [
     "minecraft:chest",
-    "horseymod-2:stripped_willow_log"
+    "horseymod-2:willow_boat"
   ],
   "result": {
     "id": "horseymod-2:willow_chest_boat"
