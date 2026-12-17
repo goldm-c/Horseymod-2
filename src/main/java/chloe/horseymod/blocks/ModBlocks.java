@@ -147,8 +147,6 @@ public class ModBlocks {
 
     public static final Block MULCH = registerBlock("mulch",
             Block::new, BlockBehaviour.Properties.of().mapColor(MapColor.WOOD).strength(0.5F).sound(SoundType.CROP));
-    public static final Block BIG_FLOWER_POT = registerBlock("big_flower_pot",
-            Block::new, BlockBehaviour.Properties.of().mapColor(MapColor.TERRACOTTA_ORANGE).sound(SoundType.DECORATED_POT).instrument(NoteBlockInstrument.BASEDRUM).requiresCorrectToolForDrops().strength(1.25F, 4.2F));
 
     public static final Block WILLOW_LOG = registerBlock("willow_log",
             RotatedPillarBlock::new, BlockBehaviour.Properties.ofFullCopy(Blocks.ACACIA_LOG).mapColor(MapColor.COLOR_LIGHT_GRAY));
@@ -363,7 +361,6 @@ public class ModBlocks {
             output.accept(RUSTED_STEEL_GRATE.asItem());
             output.accept(RUSTED_STEEL_GRATE_STAIRS.asItem());
             output.accept(RUSTED_STEEL_GRATE_SLAB.asItem());
-            output.accept(BIG_FLOWER_POT.asItem());
         });
         CreativeModeTabEvents.modifyOutputEvent(CreativeModeTabs.NATURAL_BLOCKS).register(output -> {
             output.accept(MULCH.asItem());

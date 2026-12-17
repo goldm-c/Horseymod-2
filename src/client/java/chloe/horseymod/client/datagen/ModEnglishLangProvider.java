@@ -68,7 +68,6 @@ public class ModEnglishLangProvider extends FabricLanguageProvider {
         translationBuilder.add("block.horseymod-2.steel_grate_stairs", "Steel Grate Stairs");
         translationBuilder.add("block.horseymod-2.rusted_steel_grate_stairs", "Rusted Steel Grate Stairs");
         translationBuilder.add("block.horseymod-2.mulch", "Mulch");
-        translationBuilder.add("block.horseymod-2.big_flower_pot", "Big Flower Pot");
         translationBuilder.add("block.horseymod-2.oak_table", "Oak Table");
         translationBuilder.add("block.horseymod-2.birch_table", "Birch Table");
         translationBuilder.add("block.horseymod-2.spruce_table", "Spruce Table");

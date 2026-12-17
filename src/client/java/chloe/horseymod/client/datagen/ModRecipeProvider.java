@@ -1,6 +1,7 @@
 package chloe.horseymod.client.datagen;
 
 import chloe.horseymod.blocks.ModBlocks;
+import chloe.horseymod.items.ModItemTags;
 import chloe.horseymod.items.ModItems;
 import net.fabricmc.fabric.api.datagen.v1.FabricPackOutput;
 import net.fabricmc.fabric.api.datagen.v1.provider.FabricRecipeProvider;
@@ -74,7 +75,7 @@ public class ModRecipeProvider extends FabricRecipeProvider {
                 tableBuilder(ModBlocks.BAMBOO_TABLE, Blocks.BAMBOO_PLANKS);
                 tableBuilder(ModBlocks.PALE_OAK_TABLE, Blocks.PALE_OAK_PLANKS);
                 tableBuilder(ModBlocks.WILLOW_TABLE, ModBlocks.WILLOW_PLANKS);
-                planksFromLog(ModBlocks.WILLOW_PLANKS, ModItemTagsProvider.WILLOW_LOGS, 4);
+                planksFromLog(ModBlocks.WILLOW_PLANKS, ModItemTags.WILLOW_LOGS, 4);
                 slab(RecipeCategory.BUILDING_BLOCKS, ModBlocks.WILLOW_SLAB, ModBlocks.WILLOW_PLANKS);
                 stairBuilder(ModBlocks.WILLOW_STAIRS, Ingredient.of(ModBlocks.WILLOW_PLANKS))
                         .unlockedBy(getHasName(ModBlocks.WILLOW_PLANKS), has(ModBlocks.WILLOW_PLANKS))
@@ -86,10 +87,10 @@ public class ModRecipeProvider extends FabricRecipeProvider {
                 doorBuilder(ModBlocks.WILLOW_DOOR, Ingredient.of(ModBlocks.WILLOW_PLANKS));
                 trapdoorBuilder(ModBlocks.WILLOW_TRAPDOOR, Ingredient.of(ModBlocks.WILLOW_PLANKS));
                 shelf(ModBlocks.WILLOW_SHELF, ModBlocks.STRIPPED_WILLOW_LOG);
-                signBuilder(ModBlocks.WILLOW_SIGN, Ingredient.of(ModBlocks.WILLOW_PLANKS));
-                signBuilder(ModBlocks.WILLOW_HANGING_SIGN, Ingredient.of(ModBlocks.WILLOW_PLANKS));
+                signBuilder(ModItems.WILLOW_SIGN, Ingredient.of(ModBlocks.WILLOW_PLANKS));
+                hangingSignBuilder(ModItems.WILLOW_HANGING_SIGN, Ingredient.of(ModBlocks.STRIPPED_WILLOW_LOG));
                 woodenBoat(ModItems.WILLOW_BOAT, ModBlocks.WILLOW_PLANKS);
-                chestBoat(ModItems.WILLOW_CHEST_BOAT, ModBlocks.WILLOW_PLANKS);
+                chestBoat(ModItems.WILLOW_CHEST_BOAT, ModBlocks.STRIPPED_WILLOW_LOG);
                 oreSmelting(
                         List.of(Blocks.BRICKS),
                         RecipeCategory.BUILDING_BLOCKS, // Category
@@ -171,15 +172,6 @@ public class ModRecipeProvider extends FabricRecipeProvider {
                         .unlockedBy(getHasName(ModBlocks.POLISHED_SALT), has(ModBlocks.POLISHED_SALT))
                         .save(recipeOutput);
                 wall(RecipeCategory.BUILDING_BLOCKS, ModBlocks.POLISHED_SALT_WALL, ModBlocks.POLISHED_SALT);
-
-                shaped(RecipeCategory.BUILDING_BLOCKS, ModBlocks.BIG_FLOWER_POT, 1)
-                        .pattern("b b")
-                        .pattern("b#b")
-                        .pattern("bbb")
-                        .define('b', (ItemLike) Items.BRICK)
-                        .define('#', ItemTags.DIRT)
-                        .unlockedBy(getHasName(Items.BRICK), has(Items.BRICK))
-                        .save(output);
 
                 oreSmelting(
                         List.of(Items.IRON_INGOT),

@@ -27,21 +27,6 @@
     "horseymod-2:aged_brick_slab",
     "horseymod-2:aged_brick_stairs",
     "horseymod-2:aged_brick_wall",
-    "horseymod-2:steel_block",
-    "horseymod-2:rusted_steel",
-    "horseymod-2:steel_stairs",
-    "horseymod-2:rusted_steel_stairs",
-    "horseymod-2:steel_slab",
-    "horseymod-2:rusted_steel_slab",
-    "horseymod-2:steel_beam",
-    "horseymod-2:rusted_steel_beam",
-    "horseymod-2:steel_grate",
-    "horseymod-2:rusted_steel_grate",
-    "horseymod-2:steel_grate_slab",
-    "horseymod-2:rusted_steel_grate_slab",
-    "horseymod-2:steel_grate_stairs",
-    "horseymod-2:rusted_steel_grate_stairs",
-    "horseymod-2:big_flower_pot",
     "horseymod-2:salt_block",
     "horseymod-2:salt_slab",
     "horseymod-2:salt_stairs",
@@ -53,6 +38,10 @@
     "horseymod-2:salt_bricks",
     "horseymod-2:salt_brick_slab",
     "horseymod-2:salt_brick_stairs",
-    "horseymod-2:salt_brick_wall"
+    "horseymod-2:salt_brick_wall",
+    {
+      "id": "#horseymod-2:steel_blocks",
+      "required": false
+    }
   ]
 }

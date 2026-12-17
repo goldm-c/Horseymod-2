@@ -81,7 +81,6 @@ public class ModLootTableProvider extends FabricBlockLootSubProvider {
         add(ModBlocks.RUSTED_STEEL_GRATE_SLAB, this::createSlabItemTable);
         dropSelf(ModBlocks.RUSTED_STEEL_GRATE_STAIRS);
         dropSelf(ModBlocks.MULCH);
-        dropSelf(ModBlocks.BIG_FLOWER_POT);
         dropSelf(ModBlocks.WILLOW_LOG);
         dropSelf(ModBlocks.WILLOW_WOOD);
         dropOther(ModBlocks.NATURAL_WILLOW_WOOD, ModBlocks.WILLOW_LOG);
@@ -114,9 +113,9 @@ public class ModLootTableProvider extends FabricBlockLootSubProvider {
         dropSelf(ModBlocks.BAMBOO_TABLE);
         dropSelf(ModBlocks.PALE_OAK_TABLE);
         dropSelf(ModBlocks.WILLOW_TABLE);
-        dropSelf(ModBlocks.WILLOW_SIGN);
-        dropOther(ModBlocks.WILLOW_WALL_SIGN, ModBlocks.WILLOW_SIGN);
-        dropSelf(ModBlocks.WILLOW_HANGING_SIGN);
-        dropOther(ModBlocks.WILLOW_WALL_HANGING_SIGN, ModBlocks.WILLOW_HANGING_SIGN);
+        dropOther(ModBlocks.WILLOW_SIGN, ModItems.WILLOW_SIGN);
+        dropOther(ModBlocks.WILLOW_WALL_SIGN, ModItems.WILLOW_SIGN);
+        dropOther(ModBlocks.WILLOW_HANGING_SIGN, ModItems.WILLOW_HANGING_SIGN);
+        dropOther(ModBlocks.WILLOW_WALL_HANGING_SIGN, ModItems.WILLOW_HANGING_SIGN);
     }
 }

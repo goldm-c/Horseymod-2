@@ -27,10 +27,14 @@ public class ModModelProvider extends FabricModelProvider {
 
     public static final BlockFamily WILLOW_FAMILY =
             new BlockFamily.Builder(ModBlocks.WILLOW_PLANKS)
+                    .log(ModBlocks.WILLOW_LOG)
+                    .strippedLog(ModBlocks.STRIPPED_WILLOW_LOG)
                     .stairs(ModBlocks.WILLOW_STAIRS)
                     .slab(ModBlocks.WILLOW_SLAB)
                     .button(ModBlocks.WILLOW_BUTTON)
                     .pressurePlate(ModBlocks.WILLOW_PRESSURE_PLATE)
+                    .door(ModBlocks.WILLOW_DOOR)
+                    .trapdoor(ModBlocks.WILLOW_TRAPDOOR)
                     .fence(ModBlocks.WILLOW_FENCE)
                     .fenceGate(ModBlocks.WILLOW_FENCE_GATE)
                     .sign(ModBlocks.WILLOW_SIGN, ModBlocks.WILLOW_WALL_SIGN)
@@ -40,6 +44,7 @@ public class ModModelProvider extends FabricModelProvider {
     @Override
     public void generateBlockStateModels(BlockModelGenerators blockModelGenerators) {
         blockModelGenerators.family(ModBlocks.WILLOW_PLANKS).generateFor(ModModelProvider.WILLOW_FAMILY);
+        blockModelGenerators.createShelf(ModBlocks.WILLOW_SHELF, ModBlocks.STRIPPED_WILLOW_LOG);
 
         blockModelGenerators.family(ModBlocks.MALACHITE)
                 .stairs(ModBlocks.MALACHITE_STAIRS)
@@ -88,10 +93,6 @@ public class ModModelProvider extends FabricModelProvider {
                 .slab(ModBlocks.AGED_BRICK_SLAB)
                 .wall(ModBlocks.AGED_BRICK_WALL);
 
-        blockModelGenerators.createDoor(ModBlocks.WILLOW_DOOR);
-        blockModelGenerators.createTrapdoor(ModBlocks.WILLOW_TRAPDOOR);
-        blockModelGenerators.createShelf(ModBlocks.WILLOW_SHELF, ModBlocks.STRIPPED_WILLOW_LOG);
-
         blockModelGenerators.family(ModBlocks.STEEL_BLOCK)
                 .stairs(ModBlocks.STEEL_STAIRS);
 
@@ -106,7 +107,6 @@ public class ModModelProvider extends FabricModelProvider {
                 .slab(ModBlocks.RUSTED_STEEL_GRATE_SLAB);
 
         blockModelGenerators.createTrivialCube(ModBlocks.MULCH);
-        blockModelGenerators.createTrivialBlock(ModBlocks.BIG_FLOWER_POT, TexturedModel.CUBE_TOP_BOTTOM);
 
         blockModelGenerators.createAxisAlignedPillarBlock(ModBlocks.WILLOW_LOG, TexturedModel.COLUMN_ALT);
         //blockModelGenerators.createAxisAlignedPillarBlock(ModBlocks.WILLOW_WOOD, TexturedModel.);

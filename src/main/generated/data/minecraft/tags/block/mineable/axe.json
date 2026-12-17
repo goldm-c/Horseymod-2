@@ -1,17 +1,5 @@
 {
   "values": [
-    "horseymod-2:willow_log",
-    "horseymod-2:willow_wood",
-    "horseymod-2:natural_willow_wood",
-    "horseymod-2:stripped_willow_log",
-    "horseymod-2:stripped_willow_wood",
-    "horseymod-2:willow_planks",
-    "horseymod-2:willow_slab",
-    "horseymod-2:willow_stairs",
-    "horseymod-2:willow_button",
-    "horseymod-2:willow_pressure_plate",
-    "horseymod-2:willow_fence",
-    "horseymod-2:willow_fence_gate",
     {
       "id": "#horseymod-2:tables",
       "required": false

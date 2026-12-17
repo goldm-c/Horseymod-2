@@ -1,4 +1,6 @@
 // 26.2	-999999999-01-01T00:00:00	horseymod 2/Tags for minecraft:item
+639d12e52ee4df62a40def8b72c3a201f857789c data/horseymod-2/tags/item/stripped_willow_logs.json
+64e4963f4ec87e31ac34e014c7b25a02efa89655 data/horseymod-2/tags/item/tables.json
 94795c4a2efa9b9fbdd42d055b20e71fbfaa3f35 data/horseymod-2/tags/item/willow_logs.json
 087a5ef8a1144aca3402887c4686a56e8f51fbc0 data/minecraft/tags/item/boats.json
 fdde554487e23a8843505ccd1a6ed83b4186262e data/minecraft/tags/item/chest_boats.json

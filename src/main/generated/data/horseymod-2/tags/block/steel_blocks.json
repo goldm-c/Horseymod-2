@@ -1,0 +1,16 @@
+{
+  "values": [
+    "horseymod-2:steel_block",
+    "horseymod-2:rusted_steel",
+    "horseymod-2:steel_stairs",
+    "horseymod-2:rusted_steel_stairs",
+    "horseymod-2:steel_slab",
+    "horseymod-2:rusted_steel_slab",
+    "horseymod-2:steel_beam",
+    "horseymod-2:rusted_steel_beam",
+    {
+      "id": "#horseymod-2:steel_grates",
+      "required": false
+    }
+  ]
+}

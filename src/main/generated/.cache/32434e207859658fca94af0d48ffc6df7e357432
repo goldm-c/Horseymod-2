@@ -8,7 +8,6 @@ a727b875bfeee1ea3463be4456c1467e69d83a3c data/horseymod-2/advancement/recipes/bu
 1d541accead17e085b0db19272deda493701111e data/horseymod-2/advancement/recipes/building_blocks/aged_brick_wall_from_aged_bricks_stonecutting.json
 bc7a9f85e573cebedcf17bfcba91101effc4767d data/horseymod-2/advancement/recipes/building_blocks/aged_bricks_from_smelting_bricks.json
 f3e65f5c160cc88a85492d74dd62a16e786b115d data/horseymod-2/advancement/recipes/building_blocks/bamboo_table.json
-5365b21602586660a7b177da0206a699d86e610d data/horseymod-2/advancement/recipes/building_blocks/big_flower_pot.json
 e3a5364c7f2eb7287c441d74ec63de45bb0590b2 data/horseymod-2/advancement/recipes/building_blocks/birch_table.json
 691156c9ba92ebc145183c4c94d8889ba3cbfe1f data/horseymod-2/advancement/recipes/building_blocks/cherry_table.json
 adc2bbd4b131f63881922ccea4279e39667e8c36 data/horseymod-2/advancement/recipes/building_blocks/crimson_table.json
@@ -156,7 +155,6 @@ ba1a2460c6570f67229234acdb14633286f7851b data/horseymod-2/recipe/acacia_table.js
 a01ba2355b57cc000c3eae1244728364bbb8d97d data/horseymod-2/recipe/aged_brick_wall_from_aged_bricks_stonecutting.json
 d40af4b4351819bc6e2e179fb4714c9d09d48168 data/horseymod-2/recipe/aged_bricks_from_smelting_bricks.json
 4243bba869268225df056fbe4162d7c98f048d8a data/horseymod-2/recipe/bamboo_table.json
-8625a189ccdf15c10ff4ffdbaf82574698a157af data/horseymod-2/recipe/big_flower_pot.json
 58e37b8fc7f7ec90239bb85a951dc4f52da1d285 data/horseymod-2/recipe/birch_table.json
 3169b505effbdcfa64efea4558beb6b94f3d8d09 data/horseymod-2/recipe/brown_dye.json
 5eea03dbf27b3c454a0a429cfb4a3579198137ab data/horseymod-2/recipe/cherry_table.json
@@ -289,7 +287,7 @@ d71a26133038fe5b3a090013a8528614af421f8c data/horseymod-2/recipe/steel_slab.json
 46ec6f4c35d823b27672bdf13e3fe4c846d591b3 data/horseymod-2/recipe/steel_stairs.json
 50fd8ada2a2ecc94ad9959d0bbc0c46cb135fc81 data/horseymod-2/recipe/warped_table.json
 059cac3a5757bae770c966418c27b213dcfc2314 data/horseymod-2/recipe/willow_boat.json
-9ac478730d4de6896028ea4f0f232a816a1fa04f data/horseymod-2/recipe/willow_chest_boat.json
+98d9ee1982800a2803bf55ab6084ede51109f293 data/horseymod-2/recipe/willow_chest_boat.json
 754dc6817934155a3a9507cb82891ef0fd4d2e79 data/horseymod-2/recipe/willow_planks.json
 f2f904c302dfc5dddeee28fd7921e505d812f8d4 data/horseymod-2/recipe/willow_shelf.json
 219db6a149172e2645446bcf969f3ae286b7369e data/horseymod-2/recipe/willow_slab.json
