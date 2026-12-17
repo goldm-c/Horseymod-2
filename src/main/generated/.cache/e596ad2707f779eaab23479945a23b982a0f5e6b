@@ -2,6 +2,7 @@
 9c21d152633ad294175c0ed1baae95bba3ec221f data/horseymod-2/tags/block/salt_replaceable.json
 71d250f69ae78b48b9efaba488ab321fb9f2cae0 data/horseymod-2/tags/block/steel_grates.json
 64e4963f4ec87e31ac34e014c7b25a02efa89655 data/horseymod-2/tags/block/tables.json
+26021c5340fb5da0a694346b46d1669f0e2fad2c data/minecraft/tags/block/ceiling_hanging_signs.json
 8cf15a9b1bc57aeb149a1a64513fca51cf6aefd9 data/minecraft/tags/block/dirt.json
 45126b5a8a1198c207391cae8152dc0bb3f43cca data/minecraft/tags/block/fence_gates.json
 4d07e641a7913d9da094e77c9f36fc59faf4a8d5 data/minecraft/tags/block/flower_pots.json
@@ -16,8 +17,11 @@ b5920432b6b3def6b1a81428cf81a59a7d04929e data/minecraft/tags/block/overrides_mus
 55d063fd3ce8f8be586c729153f2b950105a9c80 data/minecraft/tags/block/overworld_natural_logs.json
 69f6c0c54be27219a0b5062052e47b92053cd062 data/minecraft/tags/block/slabs.json
 7cdcad73d6b5e8f8bac67082d4cbecea8024212f data/minecraft/tags/block/stairs.json
+8dcc3450495588bb4f032759b17dea59755b941c data/minecraft/tags/block/standing_signs.json
 7f938ee173fac243865fd704739fd307ddde8579 data/minecraft/tags/block/supports_cactus.json
 0c6eec7aab15823a965ee71291e7a07edcf84109 data/minecraft/tags/block/unstable_bottom_center.json
+a1fec91b7f370980dca9aee542783e50d83142af data/minecraft/tags/block/wall_hanging_signs.json
+716f4b2737a06fb402b590f93e453aa2ac35d13e data/minecraft/tags/block/wall_signs.json
 4c6ad5902be24f7123bac7a2df49c7c58b2c9c95 data/minecraft/tags/block/walls.json
 acf9dbdb2f93a942dda646ca0463cbe58f780d7a data/minecraft/tags/block/wooden_buttons.json
 08b02006e58b04ae683aed5e645b691d8938394f data/minecraft/tags/block/wooden_doors.json

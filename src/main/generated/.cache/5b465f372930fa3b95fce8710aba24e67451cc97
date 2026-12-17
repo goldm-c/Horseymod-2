@@ -3,9 +3,11 @@
 087a5ef8a1144aca3402887c4686a56e8f51fbc0 data/minecraft/tags/item/boats.json
 fdde554487e23a8843505ccd1a6ed83b4186262e data/minecraft/tags/item/chest_boats.json
 45126b5a8a1198c207391cae8152dc0bb3f43cca data/minecraft/tags/item/fence_gates.json
+26021c5340fb5da0a694346b46d1669f0e2fad2c data/minecraft/tags/item/hanging_signs.json
 f7cac51aefd7e563c128d2131e76ead0451ceef3 data/minecraft/tags/item/logs_that_burn.json
 cad87f3a9716235e0d0dcd1f15360ecf179cc1eb data/minecraft/tags/item/planks.json
 9142654233b26acea233b2131bebb7b4c0853ccb data/minecraft/tags/item/saplings.json
+8dcc3450495588bb4f032759b17dea59755b941c data/minecraft/tags/item/signs.json
 d7944be54fe6ebc4aeb37dcfd632503e79d67f94 data/minecraft/tags/item/walls.json
 acf9dbdb2f93a942dda646ca0463cbe58f780d7a data/minecraft/tags/item/wooden_buttons.json
 08b02006e58b04ae683aed5e645b691d8938394f data/minecraft/tags/item/wooden_doors.json

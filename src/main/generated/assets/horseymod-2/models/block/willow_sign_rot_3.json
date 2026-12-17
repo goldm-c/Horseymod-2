@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/template_sign_rot_3",
+  "textures": {
+    "all": "horseymod-2:block/willow_sign",
+    "particle": "horseymod-2:block/willow_planks"
+  }
+}

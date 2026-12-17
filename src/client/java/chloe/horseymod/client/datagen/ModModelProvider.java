@@ -9,6 +9,7 @@ import net.minecraft.client.data.models.BlockModelGenerators;
 import net.minecraft.client.data.models.ItemModelGenerators;
 import net.minecraft.client.data.models.model.*;
 import net.minecraft.client.resources.model.sprite.Material;
+import net.minecraft.data.BlockFamily;
 import net.minecraft.resources.Identifier;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.Blocks;
@@ -24,8 +25,22 @@ public class ModModelProvider extends FabricModelProvider {
         super(output);
     }
 
+    public static final BlockFamily WILLOW_FAMILY =
+            new BlockFamily.Builder(ModBlocks.WILLOW_PLANKS)
+                    .stairs(ModBlocks.WILLOW_STAIRS)
+                    .slab(ModBlocks.WILLOW_SLAB)
+                    .button(ModBlocks.WILLOW_BUTTON)
+                    .pressurePlate(ModBlocks.WILLOW_PRESSURE_PLATE)
+                    .fence(ModBlocks.WILLOW_FENCE)
+                    .fenceGate(ModBlocks.WILLOW_FENCE_GATE)
+                    .sign(ModBlocks.WILLOW_SIGN, ModBlocks.WILLOW_WALL_SIGN)
+                    .hangingSign(ModBlocks.WILLOW_HANGING_SIGN, ModBlocks.WILLOW_WALL_HANGING_SIGN)
+                    .getFamily();
+
     @Override
     public void generateBlockStateModels(BlockModelGenerators blockModelGenerators) {
+        blockModelGenerators.family(ModBlocks.WILLOW_PLANKS).generateFor(ModModelProvider.WILLOW_FAMILY);
+
         blockModelGenerators.family(ModBlocks.MALACHITE)
                 .stairs(ModBlocks.MALACHITE_STAIRS)
                 .slab(ModBlocks.MALACHITE_SLAB)
@@ -72,14 +87,6 @@ public class ModModelProvider extends FabricModelProvider {
                 .stairs(ModBlocks.AGED_BRICK_STAIRS)
                 .slab(ModBlocks.AGED_BRICK_SLAB)
                 .wall(ModBlocks.AGED_BRICK_WALL);
-
-        blockModelGenerators.family(ModBlocks.WILLOW_PLANKS)
-                .stairs(ModBlocks.WILLOW_STAIRS)
-                .slab(ModBlocks.WILLOW_SLAB)
-                .button(ModBlocks.WILLOW_BUTTON)
-                .pressurePlate(ModBlocks.WILLOW_PRESSURE_PLATE)
-                .fence(ModBlocks.WILLOW_FENCE)
-                .fenceGate(ModBlocks.WILLOW_FENCE_GATE);
 
         blockModelGenerators.createDoor(ModBlocks.WILLOW_DOOR);
         blockModelGenerators.createTrapdoor(ModBlocks.WILLOW_TRAPDOOR);

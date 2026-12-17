@@ -114,5 +114,9 @@ public class ModLootTableProvider extends FabricBlockLootSubProvider {
         dropSelf(ModBlocks.BAMBOO_TABLE);
         dropSelf(ModBlocks.PALE_OAK_TABLE);
         dropSelf(ModBlocks.WILLOW_TABLE);
+        dropSelf(ModBlocks.WILLOW_SIGN);
+        dropOther(ModBlocks.WILLOW_WALL_SIGN, ModBlocks.WILLOW_SIGN);
+        dropSelf(ModBlocks.WILLOW_HANGING_SIGN);
+        dropOther(ModBlocks.WILLOW_WALL_HANGING_SIGN, ModBlocks.WILLOW_HANGING_SIGN);
     }
 }

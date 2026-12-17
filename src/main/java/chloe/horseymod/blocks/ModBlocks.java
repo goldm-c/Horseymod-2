@@ -4,6 +4,8 @@ import chloe.horseymod.Horseymod2;
 import chloe.horseymod.world.ModTreeGrower;
 import net.fabricmc.fabric.api.client.rendering.v1.BlockColorRegistry;
 import net.fabricmc.fabric.api.creativetab.v1.CreativeModeTabEvents;
+import net.fabricmc.fabric.api.object.builder.v1.block.type.BlockSetTypeBuilder;
+import net.fabricmc.fabric.api.object.builder.v1.block.type.WoodTypeBuilder;
 import net.minecraft.resources.Identifier;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.world.item.BlockItem;
@@ -14,6 +16,7 @@ import net.minecraft.world.level.block.*;
 import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.registries.Registries;
+import net.minecraft.world.level.block.entity.BlockEntityTypes;
 import net.minecraft.world.level.block.grower.TreeGrower;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.block.state.properties.BlockSetType;
@@ -26,6 +29,10 @@ import java.util.function.Function;
 
 
 public class ModBlocks {
+    public static final Identifier WILLOW_TYPE_ID = Identifier.fromNamespaceAndPath(Horseymod2.MOD_ID, "willow");
+    public static final BlockSetType WILLOW_BLOCK_SET_TYPE = BlockSetTypeBuilder.copyOf(BlockSetType.ACACIA).build(WILLOW_TYPE_ID);
+    public static final WoodType WILLOW_WOOD_TYPE = WoodTypeBuilder.copyOf(WoodType.ACACIA).register(WILLOW_TYPE_ID, WILLOW_BLOCK_SET_TYPE);
+
     public static final Block MALACHITE = registerBlock("malachite",
             Block::new, BlockBehaviour.Properties.ofFullCopy(Blocks.TUFF).mapColor(MapColor.WARPED_NYLIUM));
     public static final Block MALACHITE_SLAB = registerBlock("malachite_slab",
@@ -160,19 +167,27 @@ public class ModBlocks {
     public static final Block WILLOW_STAIRS = registerBlock("willow_stairs",
             settings -> new StairBlock(ModBlocks.WILLOW_PLANKS.defaultBlockState(), settings), BlockBehaviour.Properties.ofFullCopy(ModBlocks.WILLOW_PLANKS));
     public static final Block WILLOW_BUTTON = registerBlock("willow_button",
-            settings -> new ButtonBlock(BlockSetType.ACACIA, 30, settings), BlockBehaviour.Properties.ofFullCopy(Blocks.ACACIA_BUTTON));
+            settings -> new ButtonBlock(ModBlocks.WILLOW_BLOCK_SET_TYPE, 30, settings), BlockBehaviour.Properties.ofFullCopy(Blocks.ACACIA_BUTTON));
     public static final Block WILLOW_PRESSURE_PLATE = registerBlock("willow_pressure_plate",
-            settings -> new PressurePlateBlock(BlockSetType.ACACIA, settings), BlockBehaviour.Properties.ofFullCopy(Blocks.ACACIA_PRESSURE_PLATE).mapColor(MapColor.COLOR_LIGHT_GRAY));
+            settings -> new PressurePlateBlock(ModBlocks.WILLOW_BLOCK_SET_TYPE, settings), BlockBehaviour.Properties.ofFullCopy(Blocks.ACACIA_PRESSURE_PLATE).mapColor(MapColor.COLOR_LIGHT_GRAY));
     public static final Block WILLOW_FENCE = registerBlock("willow_fence",
             FenceBlock::new, BlockBehaviour.Properties.ofFullCopy(ModBlocks.WILLOW_PLANKS));
     public static final Block WILLOW_FENCE_GATE = registerBlock("willow_fence_gate",
-            settings -> new FenceGateBlock(WoodType.ACACIA, settings), BlockBehaviour.Properties.ofFullCopy(ModBlocks.WILLOW_PLANKS));
+            settings -> new FenceGateBlock(ModBlocks.WILLOW_WOOD_TYPE, settings), BlockBehaviour.Properties.ofFullCopy(ModBlocks.WILLOW_PLANKS));
     public static final Block WILLOW_DOOR = registerBlock("willow_door",
-            settings -> new DoorBlock(BlockSetType.ACACIA, settings), BlockBehaviour.Properties.ofFullCopy(Blocks.ACACIA_DOOR).mapColor(MapColor.COLOR_LIGHT_GRAY));
+            settings -> new DoorBlock(ModBlocks.WILLOW_BLOCK_SET_TYPE, settings), BlockBehaviour.Properties.ofFullCopy(Blocks.ACACIA_DOOR).mapColor(MapColor.COLOR_LIGHT_GRAY));
     public static final Block WILLOW_TRAPDOOR = registerBlock("willow_trapdoor",
-            settings -> new TrapDoorBlock(BlockSetType.ACACIA, settings), BlockBehaviour.Properties.ofFullCopy(Blocks.ACACIA_TRAPDOOR).mapColor(MapColor.COLOR_LIGHT_GRAY));
+            settings -> new TrapDoorBlock(ModBlocks.WILLOW_BLOCK_SET_TYPE, settings), BlockBehaviour.Properties.ofFullCopy(Blocks.ACACIA_TRAPDOOR).mapColor(MapColor.COLOR_LIGHT_GRAY));
     public static final Block WILLOW_SHELF = registerBlock("willow_shelf",
             ShelfBlock::new, BlockBehaviour.Properties.ofFullCopy(Blocks.ACACIA_SHELF).mapColor(MapColor.COLOR_LIGHT_GRAY));
+    public static final Block WILLOW_SIGN = registerBlockWithoutItem("willow_sign",
+            settings -> new StandingSignBlock(ModBlocks.WILLOW_WOOD_TYPE, settings), BlockBehaviour.Properties.ofFullCopy(Blocks.ACACIA_SIGN).mapColor(MapColor.COLOR_LIGHT_GRAY));
+    public static final Block WILLOW_WALL_SIGN = registerBlockWithoutItem("willow_wall_sign",
+            settings -> new WallSignBlock(ModBlocks.WILLOW_WOOD_TYPE, settings), BlockBehaviour.Properties.ofFullCopy(Blocks.ACACIA_WALL_SIGN).mapColor(MapColor.COLOR_LIGHT_GRAY));
+    public static final Block WILLOW_HANGING_SIGN = registerBlockWithoutItem("willow_hanging_sign",
+            settings -> new CeilingHangingSignBlock(ModBlocks.WILLOW_WOOD_TYPE, settings), BlockBehaviour.Properties.ofFullCopy(Blocks.ACACIA_HANGING_SIGN).mapColor(MapColor.COLOR_LIGHT_GRAY));
+    public static final Block WILLOW_WALL_HANGING_SIGN = registerBlockWithoutItem("willow_wall_hanging_sign",
+            settings -> new WallHangingSignBlock(ModBlocks.WILLOW_WOOD_TYPE, settings), BlockBehaviour.Properties.ofFullCopy(Blocks.ACACIA_WALL_HANGING_SIGN).mapColor(MapColor.COLOR_LIGHT_GRAY));
 
     public static final Block WILLOW_LEAVES = registerBlock("willow_leaves",
             settings -> new TintedParticleLeavesBlock(0.01f, settings), BlockBehaviour.Properties.ofFullCopy(Blocks.ACACIA_LEAVES));
@@ -262,6 +277,12 @@ public class ModBlocks {
 
     public static void registerModBlocks() {
         Horseymod2.LOGGER.info("Registering blocks");
+
+        BlockEntityTypes.SIGN.addValidBlock(WILLOW_SIGN);
+        BlockEntityTypes.SIGN.addValidBlock(WILLOW_WALL_SIGN);
+        BlockEntityTypes.HANGING_SIGN.addValidBlock(WILLOW_HANGING_SIGN);
+        BlockEntityTypes.HANGING_SIGN.addValidBlock(WILLOW_WALL_HANGING_SIGN);
+
         CreativeModeTabEvents.modifyOutputEvent(CreativeModeTabs.BUILDING_BLOCKS).register(output -> {
             output.accept(OAK_TABLE.asItem());
             output.accept(SPRUCE_TABLE.asItem());

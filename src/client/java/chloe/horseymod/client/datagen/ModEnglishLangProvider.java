@@ -100,6 +100,12 @@ public class ModEnglishLangProvider extends FabricLanguageProvider {
         translationBuilder.add("block.horseymod-2.willow_vines", "Willow Vines");
         translationBuilder.add("block.horseymod-2.willow_sapling", "Willow Sapling");
         translationBuilder.add("block.horseymod-2.willow_table", "Willow Table");
+        translationBuilder.add("block.horseymod-2.willow_sign", "Willow Sign");
+        translationBuilder.add("block.horseymod-2.willow_wall_sign", "Willow Sign");
+        translationBuilder.add("item.horseymod-2.willow_sign", "Willow Sign");
+        translationBuilder.add("block.horseymod-2.willow_hanging_sign", "Willow Hanging Sign");
+        translationBuilder.add("block.horseymod-2.willow_wall_hanging_sign", "Willow Hanging Sign");
+        translationBuilder.add("item.horseymod-2.willow_hanging_sign", "Willow Hanging Sign");
         translationBuilder.add("item.horseymod-2.willow_boat", "Willow Boat");
         translationBuilder.add("item.horseymod-2.willow_chest_boat", "Willow Chest Boat");
         translationBuilder.add("item.horseymod-2.salt", "Salt");

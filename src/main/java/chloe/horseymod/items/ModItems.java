@@ -9,9 +9,7 @@ import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.Identifier;
 import net.minecraft.resources.ResourceKey;
-import net.minecraft.world.item.BoatItem;
-import net.minecraft.world.item.CreativeModeTabs;
-import net.minecraft.world.item.Item;
+import net.minecraft.world.item.*;
 
 import java.util.function.Function;
 
@@ -24,6 +22,10 @@ public class ModItems {
             properties -> new BoatItem(ModEntities.WILLOW_BOAT, properties.stacksTo(1)));
     public static final Item WILLOW_CHEST_BOAT = registerItem("willow_chest_boat",
             properties -> new BoatItem(ModEntities.WILLOW_CHEST_BOAT, properties.stacksTo(1)));
+    public static final Item WILLOW_SIGN = registerItem("willow_sign",
+            properties -> new SignItem(ModBlocks.WILLOW_SIGN, ModBlocks.WILLOW_WALL_SIGN, properties));
+    public static final Item WILLOW_HANGING_SIGN = registerItem("willow_hanging_sign",
+            properties -> new HangingSignItem(ModBlocks.WILLOW_HANGING_SIGN, ModBlocks.WILLOW_WALL_HANGING_SIGN, properties));
     public static final Item SALT = registerItem("salt", Item::new);
 
     private static Item registerItem(String name, Function<Item.Properties, Item> function) {
@@ -34,6 +36,10 @@ public class ModItems {
     public static void registerModItems() {
         Horseymod2.LOGGER.info("Registering Mod Items for " + Horseymod2.MOD_ID);
 
+        CreativeModeTabEvents.modifyOutputEvent(CreativeModeTabs.FUNCTIONAL_BLOCKS).register(output -> {
+            output.accept(WILLOW_SIGN);
+            output.accept(WILLOW_HANGING_SIGN);
+        });
         CreativeModeTabEvents.modifyOutputEvent(CreativeModeTabs.TOOLS_AND_UTILITIES).register(output -> {
             output.accept(WILLOW_BOAT);
             output.accept(WILLOW_CHEST_BOAT);

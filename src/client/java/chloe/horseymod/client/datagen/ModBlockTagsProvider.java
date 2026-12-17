@@ -221,6 +221,15 @@ public class ModBlockTagsProvider extends FabricTagsProvider.BlockTagsProvider {
         tag(BlockTags.WOODEN_SHELVES)
                 .add(ModBlocks.getRK(ModBlocks.WILLOW_SHELF));
 
+        tag(BlockTags.STANDING_SIGNS)
+                .add(ModBlocks.getRK(ModBlocks.WILLOW_SIGN));
+        tag(BlockTags.WALL_SIGNS)
+                .add(ModBlocks.getRK(ModBlocks.WILLOW_WALL_SIGN));
+        tag(BlockTags.CEILING_HANGING_SIGNS)
+                .add(ModBlocks.getRK(ModBlocks.WILLOW_HANGING_SIGN));
+        tag(BlockTags.WALL_HANGING_SIGNS)
+                .add(ModBlocks.getRK(ModBlocks.WILLOW_WALL_HANGING_SIGN));
+
         tag(BlockTags.DIRT)
                 .add(ModBlocks.getRK(ModBlocks.MULCH))
                 .add(ModBlocks.getRK(ModBlocks.BIG_FLOWER_POT));

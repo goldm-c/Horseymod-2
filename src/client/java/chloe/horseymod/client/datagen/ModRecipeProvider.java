@@ -86,6 +86,8 @@ public class ModRecipeProvider extends FabricRecipeProvider {
                 doorBuilder(ModBlocks.WILLOW_DOOR, Ingredient.of(ModBlocks.WILLOW_PLANKS));
                 trapdoorBuilder(ModBlocks.WILLOW_TRAPDOOR, Ingredient.of(ModBlocks.WILLOW_PLANKS));
                 shelf(ModBlocks.WILLOW_SHELF, ModBlocks.STRIPPED_WILLOW_LOG);
+                signBuilder(ModBlocks.WILLOW_SIGN, Ingredient.of(ModBlocks.WILLOW_PLANKS));
+                signBuilder(ModBlocks.WILLOW_HANGING_SIGN, Ingredient.of(ModBlocks.WILLOW_PLANKS));
                 woodenBoat(ModItems.WILLOW_BOAT, ModBlocks.WILLOW_PLANKS);
                 chestBoat(ModItems.WILLOW_CHEST_BOAT, ModBlocks.WILLOW_PLANKS);
                 oreSmelting(

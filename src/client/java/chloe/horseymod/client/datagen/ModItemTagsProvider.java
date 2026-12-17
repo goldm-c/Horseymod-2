@@ -68,6 +68,11 @@ public class ModItemTagsProvider extends FabricTagsProvider.ItemTagsProvider {
         tag(ItemTags.SAPLINGS)
                 .add(ModItems.getRK(ModBlocks.WILLOW_SAPLING.asItem()));
 
+        tag(ItemTags.SIGNS)
+                .add(ModItems.getRK(ModBlocks.WILLOW_SIGN.asItem()));
+        tag(ItemTags.HANGING_SIGNS)
+                .add(ModItems.getRK(ModBlocks.WILLOW_HANGING_SIGN.asItem()));
+
         tag(ItemTags.WALLS)
                 .add(ModItems.getRK(ModBlocks.AGED_BRICK_WALL.asItem()))
                 .add(ModItems.getRK(ModBlocks.MALACHITE_WALL.asItem()))

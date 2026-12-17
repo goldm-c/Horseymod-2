@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "horseymod-2:block/willow_wall_hanging_sign",
+      "y": 270
+    },
+    "facing=north": {
+      "model": "horseymod-2:block/willow_wall_hanging_sign",
+      "y": 180
+    },
+    "facing=south": {
+      "model": "horseymod-2:block/willow_wall_hanging_sign"
+    },
+    "facing=west": {
+      "model": "horseymod-2:block/willow_wall_hanging_sign",
+      "y": 90
+    }
+  }
+}
