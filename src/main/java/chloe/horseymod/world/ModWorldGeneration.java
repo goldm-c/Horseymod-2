@@ -10,10 +10,7 @@ import net.minecraft.world.level.levelgen.GenerationStep;
 public class ModWorldGeneration {
     public static void generateModWorldGen() {
         BiomeModifications.addFeature(BiomeSelectors.tag(BiomeTags.IS_OCEAN),
-                GenerationStep.Decoration.UNDERGROUND_ORES, ModPlacedFeatures.DISK_SALT);
-
-        BiomeModifications.addFeature(BiomeSelectors.includeByKey(Biomes.DESERT),
-                GenerationStep.Decoration.UNDERGROUND_ORES, ModPlacedFeatures.DISK_SALT);
+                GenerationStep.Decoration.UNDERGROUND_ORES, ModPlacedFeatures.ORE_SALT_OCEAN);
 
         BiomeModifications.addFeature(BiomeSelectors.foundInOverworld(),
                 GenerationStep.Decoration.UNDERGROUND_ORES, ModPlacedFeatures.ORE_SALT);

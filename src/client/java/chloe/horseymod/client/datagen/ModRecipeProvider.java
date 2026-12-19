@@ -136,6 +136,14 @@ public class ModRecipeProvider extends FabricRecipeProvider {
                         .save(recipeOutput);
                 wall(RecipeCategory.BUILDING_BLOCKS, ModBlocks.AGED_BRICK_WALL, ModBlocks.AGED_BRICKS);
 
+                shaped(RecipeCategory.BUILDING_BLOCKS, ModBlocks.MALACHITE, 4)
+                        .pattern("cd")
+                        .pattern("dc")
+                        .define('d', (ItemLike) Blocks.COBBLED_DEEPSLATE)
+                        .define('c', (ItemLike) Items.RAW_COPPER)
+                        .unlockedBy(getHasName(Items.RAW_COPPER), has(Items.RAW_COPPER))
+                        .save(output);
+
                 slab(RecipeCategory.BUILDING_BLOCKS, ModBlocks.MALACHITE_SLAB, ModBlocks.MALACHITE);
                 stairBuilder(ModBlocks.MALACHITE_STAIRS, Ingredient.of(ModBlocks.MALACHITE))
                         .unlockedBy(getHasName(ModBlocks.MALACHITE), has(ModBlocks.MALACHITE))

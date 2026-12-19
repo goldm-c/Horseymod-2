@@ -1,8 +1,7 @@
 // 26.2	-999999999-01-01T00:00:00	horseymod 2/Neiighh! Horseymod Data Provider
-424c0455ab79704f4abba90e74cedf7da1445c79 data/horseymod-2/worldgen/configured_feature/disk_salt.json
-1a38be9b87263fd190643151902da90ea45a4246 data/horseymod-2/worldgen/configured_feature/ore_salt.json
-d168fdfda105b2bfafb6fb782948b238c65b5b1f data/horseymod-2/worldgen/configured_feature/ore_salt_mountain.json
-9a9c4e9bdca89e4e76ebcdad5a10f9d22da56ff9 data/horseymod-2/worldgen/placed_feature/disk_salt.json
-0901ddc6e05587c8ceac88185c086ac5919bc145 data/horseymod-2/worldgen/placed_feature/disk_salt_desert.json
-3eb862b3520cb0dac7cd971a11306ddcf9312652 data/horseymod-2/worldgen/placed_feature/ore_salt.json
-178a980bff1a13c771c0beff68cfe62eff1390b9 data/horseymod-2/worldgen/placed_feature/ore_salt_mountain.json
+126d27303a831a14f6ec97cc5373482b4f1f0494 data/horseymod-2/worldgen/configured_feature/ore_salt.json
+b2c55dd2ee9cd77093ec0b78c69ef7f0b6232913 data/horseymod-2/worldgen/configured_feature/ore_salt_mountain.json
+4a2aea74797746e6029d61298eb84f2606c25428 data/horseymod-2/worldgen/configured_feature/ore_salt_ocean.json
+974c41a079472608745a44e14cb0e11d74aad25a data/horseymod-2/worldgen/placed_feature/disk_salt.json
+31e116ab2d6d77b210142a2efd86ffdd4da806c5 data/horseymod-2/worldgen/placed_feature/ore_salt.json
+6ab23bf5086740b88118426f37f7de96856d0177 data/horseymod-2/worldgen/placed_feature/ore_salt_mountain.json

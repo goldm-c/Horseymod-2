@@ -51,6 +51,21 @@ public class ModItemTagsProvider extends FabricTagsProvider.ItemTagsProvider {
                 .add(ModItems.getRK(ModBlocks.BAMBOO_TABLE.asItem()))
                 .add(ModItems.getRK(ModBlocks.PALE_OAK_TABLE.asItem()))
                 .add(ModItems.getRK(ModBlocks.WILLOW_TABLE.asItem()));
+        tag(ModItemTags.STEEL_BLOCKS)
+                .add(ModItems.getRK(ModBlocks.STEEL_BLOCK.asItem()))
+                .add(ModItems.getRK(ModBlocks.RUSTED_STEEL.asItem()))
+                .add(ModItems.getRK(ModBlocks.STEEL_STAIRS.asItem()))
+                .add(ModItems.getRK(ModBlocks.RUSTED_STEEL_STAIRS.asItem()))
+                .add(ModItems.getRK(ModBlocks.STEEL_SLAB.asItem()))
+                .add(ModItems.getRK(ModBlocks.RUSTED_STEEL_SLAB.asItem()))
+                .add(ModItems.getRK(ModBlocks.STEEL_BEAM.asItem()))
+                .add(ModItems.getRK(ModBlocks.RUSTED_STEEL_BEAM.asItem()))
+                .add(ModItems.getRK(ModBlocks.STEEL_GRATE.asItem()))
+                .add(ModItems.getRK(ModBlocks.RUSTED_STEEL_GRATE.asItem()))
+                .add(ModItems.getRK(ModBlocks.STEEL_GRATE_STAIRS.asItem()))
+                .add(ModItems.getRK(ModBlocks.RUSTED_STEEL_GRATE_STAIRS.asItem()))
+                .add(ModItems.getRK(ModBlocks.STEEL_GRATE_SLAB.asItem()))
+                .add(ModItems.getRK(ModBlocks.RUSTED_STEEL_GRATE_SLAB.asItem()));
 
         tag(ItemTags.LOGS_THAT_BURN)
                 .addOptionalTag(ModItemTags.WILLOW_LOGS);
@@ -109,5 +124,22 @@ public class ModItemTagsProvider extends FabricTagsProvider.ItemTagsProvider {
                 .add(ModItems.getRK(ModItems.WILLOW_BOAT));
         tag(ItemTags.CHEST_BOATS)
                 .add(ModItems.getRK(ModItems.WILLOW_CHEST_BOAT));
+
+        tag(ItemTags.SULFUR_CUBE_ARCHETYPE_SLOW_FLAT)
+                .add(ModItems.getRK(ModBlocks.STEEL_BLOCK.asItem()))
+                .add(ModItems.getRK(ModBlocks.RUSTED_STEEL.asItem()))
+                .add(ModItems.getRK(ModBlocks.STEEL_BEAM.asItem()))
+                .add(ModItems.getRK(ModBlocks.RUSTED_STEEL_BEAM.asItem()));
+        tag(ItemTags.SULFUR_CUBE_ARCHETYPE_REGULAR)
+                .add(ModItems.getRK(ModBlocks.MULCH.asItem()));
+        tag(ItemTags.SULFUR_CUBE_ARCHETYPE_SLOW_BOUNCY)
+                .add(ModItems.getRK(ModBlocks.MALACHITE.asItem()))
+                .add(ModItems.getRK(ModBlocks.MALACHITE_BRICKS.asItem()))
+                .add(ModItems.getRK(ModBlocks.POLISHED_MALACHITE.asItem()))
+                .add(ModItems.getRK(ModBlocks.POLISHED_DRIPSTONE.asItem()))
+                .add(ModItems.getRK(ModBlocks.DRIPSTONE_BRICKS.asItem()))
+                .add(ModItems.getRK(ModBlocks.SALT_BLOCK.asItem()))
+                .add(ModItems.getRK(ModBlocks.POLISHED_SALT.asItem()))
+                .add(ModItems.getRK(ModBlocks.SALT_BRICKS.asItem()));
     }
 }

@@ -15,6 +15,7 @@ ecc38c59ad83a65b01b2069c9ade1fbb4541cb0a data/minecraft/tags/block/mineable/pick
 b5920432b6b3def6b1a81428cf81a59a7d04929e data/minecraft/tags/block/mineable/shovel.json
 b5920432b6b3def6b1a81428cf81a59a7d04929e data/minecraft/tags/block/overrides_mushroom_light_requirement.json
 55d063fd3ce8f8be586c729153f2b950105a9c80 data/minecraft/tags/block/overworld_natural_logs.json
+cad87f3a9716235e0d0dcd1f15360ecf179cc1eb data/minecraft/tags/block/planks.json
 69f6c0c54be27219a0b5062052e47b92053cd062 data/minecraft/tags/block/slabs.json
 7cdcad73d6b5e8f8bac67082d4cbecea8024212f data/minecraft/tags/block/stairs.json
 8dcc3450495588bb4f032759b17dea59755b941c data/minecraft/tags/block/standing_signs.json

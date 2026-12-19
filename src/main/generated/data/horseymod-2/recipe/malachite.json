@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "c": "minecraft:raw_copper",
+    "d": "minecraft:cobbled_deepslate"
+  },
+  "pattern": [
+    "cd",
+    "dc"
+  ],
+  "result": {
+    "count": 4,
+    "id": "horseymod-2:malachite"
+  }
+}

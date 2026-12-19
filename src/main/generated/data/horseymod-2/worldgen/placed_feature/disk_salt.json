@@ -1,12 +1,12 @@
 {
-  "feature": "horseymod-2:disk_salt",
+  "feature": "horseymod-2:ore_salt_ocean",
   "placement": [
     {
       "type": "minecraft:in_square"
     },
     {
       "type": "minecraft:rarity_filter",
-      "chance": 5
+      "chance": 10
     },
     {
       "type": "minecraft:heightmap",

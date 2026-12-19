@@ -46,11 +46,8 @@ public class ModLootTableProvider extends FabricBlockLootSubProvider {
         dropSelf(ModBlocks.DRIPSTONE_BRICK_STAIRS);
         dropSelf(ModBlocks.DRIPSTONE_BRICK_WALL);
 
-        add(ModBlocks.SALT_BLOCK, LootTable.lootTable().withPool
-                (applyExplosionCondition(ModItems.SALT, LootPool.lootPool()
-                        .setRolls(new UniformGenerator(new ConstantValue(2), new ConstantValue(4)))
-                        .add(LootItem.lootTableItem(ModItems.SALT)))));
-        //TODO add Silk Touch
+        add(ModBlocks.SALT_BLOCK, block -> this.createSingleItemTableWithSilkTouch
+                        (block, ModItems.SALT, new UniformGenerator(new ConstantValue(2), new ConstantValue(4))));
 
         add(ModBlocks.SALT_SLAB, this::createSlabItemTable);
         dropSelf(ModBlocks.SALT_STAIRS);

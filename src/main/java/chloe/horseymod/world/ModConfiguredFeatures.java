@@ -32,7 +32,7 @@ import java.util.Optional;
 
 public class ModConfiguredFeatures {
     public static final ResourceKey<ConfiguredFeature<?, ?>> WILLOW_TREE = keyOfFeature("willow");
-    public static final ResourceKey<ConfiguredFeature<?, ?>> DISK_SALT = keyOfFeature("disk_salt");
+    public static final ResourceKey<ConfiguredFeature<?, ?>> ORE_SALT_OCEAN = keyOfFeature("ore_salt_ocean");
     public static final ResourceKey<ConfiguredFeature<?, ?>> ORE_SALT = keyOfFeature("ore_salt");
     public static final ResourceKey<ConfiguredFeature<?, ?>> ORE_SALT_MOUNTAIN = keyOfFeature("ore_salt_mountain");
 
@@ -57,9 +57,8 @@ public class ModConfiguredFeatures {
                 new TwoLayersFeatureSize(1, 0, 2),
                 BlockStateProvider.simple(Blocks.DIRT)
         ).build());*/
-        register(context, DISK_SALT, Feature.DISK, new DiskConfiguration(BlockStateProvider.simple(ModBlocks.SALT_BLOCK),
-                BlockPredicate.matchesTag(ModBlockTags.SALT_REPLACEABLE), new UniformInt(2, 4), 2));
-        register(context, ORE_SALT, Feature.ORE, new OreConfiguration(stoneReplaceables, ModBlocks.SALT_BLOCK.defaultBlockState(), 18));
-        register(context, ORE_SALT_MOUNTAIN, Feature.ORE, new OreConfiguration(stoneReplaceables, ModBlocks.SALT_BLOCK.defaultBlockState(), 22));
+        register(context, ORE_SALT, Feature.ORE, new OreConfiguration(stoneReplaceables, ModBlocks.SALT_BLOCK.defaultBlockState(), 36));
+        register(context, ORE_SALT_OCEAN, Feature.ORE, new OreConfiguration(new TagMatchTest(ModBlockTags.SALT_REPLACEABLE), ModBlocks.SALT_BLOCK.defaultBlockState(), 50));
+        register(context, ORE_SALT_MOUNTAIN, Feature.ORE, new OreConfiguration(new TagMatchTest(ModBlockTags.SALT_REPLACEABLE), ModBlocks.SALT_BLOCK.defaultBlockState(), 64));
     }
 }

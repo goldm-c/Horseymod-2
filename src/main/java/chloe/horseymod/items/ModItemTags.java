@@ -10,4 +10,5 @@ public class ModItemTags {
     public static final TagKey<Item> WILLOW_LOGS = TagKey.create(Registries.ITEM, Identifier.fromNamespaceAndPath(Horseymod2.MOD_ID, "willow_logs"));
     public static final TagKey<Item> STRIPPED_WILLOW_LOGS = TagKey.create(Registries.ITEM, Identifier.fromNamespaceAndPath(Horseymod2.MOD_ID, "stripped_willow_logs"));
     public static final TagKey<Item> TABLES = TagKey.create(Registries.ITEM, Identifier.fromNamespaceAndPath(Horseymod2.MOD_ID, "tables"));
+    public static final TagKey<Item> STEEL_BLOCKS = TagKey.create(Registries.ITEM, Identifier.fromNamespaceAndPath(Horseymod2.MOD_ID, "steel_blocks"));
 }

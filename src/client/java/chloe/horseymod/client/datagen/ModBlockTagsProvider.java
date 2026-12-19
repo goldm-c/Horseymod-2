@@ -124,6 +124,9 @@ public class ModBlockTagsProvider extends FabricTagsProvider.BlockTagsProvider {
                 .add(ModBlocks.getRK(ModBlocks.STRIPPED_WILLOW_LOG))
                 .add(ModBlocks.getRK(ModBlocks.STRIPPED_WILLOW_WOOD));
 
+        tag(BlockTags.PLANKS)
+                .add(ModBlocks.getRK(ModBlocks.WILLOW_PLANKS));
+
         tag(BlockTags.LEAVES)
                 .add(ModBlocks.getRK(ModBlocks.WILLOW_LEAVES))
                 .add(ModBlocks.getRK(ModBlocks.WILLOW_VINES));
