@@ -12,7 +12,7 @@ cad87f3a9716235e0d0dcd1f15360ecf179cc1eb data/minecraft/tags/item/planks.json
 9142654233b26acea233b2131bebb7b4c0853ccb data/minecraft/tags/item/saplings.json
 8dcc3450495588bb4f032759b17dea59755b941c data/minecraft/tags/item/signs.json
 b5920432b6b3def6b1a81428cf81a59a7d04929e data/minecraft/tags/item/sulfur_cube_archetype/regular.json
-b2eed63944d689d866acabdb267f4e02417698d2 data/minecraft/tags/item/sulfur_cube_archetype/slow_bouncy.json
+cfbdf2a8630e2fcf53c01d4bb6aac765757aa54a data/minecraft/tags/item/sulfur_cube_archetype/slow_bouncy.json
 49f5197ee25f04e1912e5e9bf45470dc49b4cb77 data/minecraft/tags/item/sulfur_cube_archetype/slow_flat.json
 d7944be54fe6ebc4aeb37dcfd632503e79d67f94 data/minecraft/tags/item/walls.json
 acf9dbdb2f93a942dda646ca0463cbe58f780d7a data/minecraft/tags/item/wooden_buttons.json

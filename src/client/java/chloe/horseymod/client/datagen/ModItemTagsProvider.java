@@ -133,6 +133,7 @@ public class ModItemTagsProvider extends FabricTagsProvider.ItemTagsProvider {
         tag(ItemTags.SULFUR_CUBE_ARCHETYPE_REGULAR)
                 .add(ModItems.getRK(ModBlocks.MULCH.asItem()));
         tag(ItemTags.SULFUR_CUBE_ARCHETYPE_SLOW_BOUNCY)
+                .add(ModItems.getRK(ModBlocks.AGED_BRICKS.asItem()))
                 .add(ModItems.getRK(ModBlocks.MALACHITE.asItem()))
                 .add(ModItems.getRK(ModBlocks.MALACHITE_BRICKS.asItem()))
                 .add(ModItems.getRK(ModBlocks.POLISHED_MALACHITE.asItem()))
