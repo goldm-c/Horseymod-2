@@ -1,0 +1,22 @@
+{
+  "duck_ambient": {
+    "sounds": [
+      "horseymod-2:duck_quack_1",
+      "horseymod-2:duck_quack_2",
+      "horseymod-2:duck_quack_3"
+    ],
+    "subtitle": "sounds.horseymod-2.duck_ambient"
+  },
+  "duck_death": {
+    "sounds": [
+      "horseymod-2:duck_death_1"
+    ],
+    "subtitle": "sounds.horseymod-2.duck_death"
+  },
+  "duck_hurt": {
+    "sounds": [
+      "horseymod-2:duck_hurt_1"
+    ],
+    "subtitle": "sounds.horseymod-2.duck_hurt"
+  }
+}

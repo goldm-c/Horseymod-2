@@ -1,6 +1,7 @@
 package chloe.horseymod.client;
 
 import chloe.horseymod.blocks.ModBlocks;
+import chloe.horseymod.client.entities.*;
 import chloe.horseymod.entities.ModEntities;
 import net.fabricmc.api.ClientModInitializer;
 import net.fabricmc.fabric.api.client.rendering.v1.BlockColorRegistry;
@@ -20,8 +21,12 @@ public class Horseymod2Client implements ClientModInitializer {
 		BlockColorRegistry.register(List.of((BlockTintSource) state -> ARGB.opaque(0xA0FF60)), ModBlocks.WILLOW_LEAVES);
 		BlockColorRegistry.register(List.of((BlockTintSource) state -> ARGB.opaque(0xA0FF60)), ModBlocks.WILLOW_VINES);
 
+		ModelLayerRegistry.registerModelLayer(ModModelLayerLocations.DUCK, AdultDuckModel::createBodyLayer);
+		ModelLayerRegistry.registerModelLayer(ModModelLayerLocations.DUCK_BABY, BabyDuckModel::createBodyLayer);
 		ModelLayerRegistry.registerModelLayer(ModModelLayerLocations.WILLOW_BOAT, BoatModel::createBoatModel);
 		ModelLayerRegistry.registerModelLayer(ModModelLayerLocations.WILLOW_CHEST_BOAT, BoatModel::createChestBoatModel);
+
+		EntityRenderers.register(ModEntities.DUCK, DuckRenderer::new);
 		EntityRenderers.register(ModEntities.WILLOW_BOAT, context -> new BoatRenderer(context, ModModelLayerLocations.WILLOW_BOAT));
 		EntityRenderers.register(ModEntities.WILLOW_CHEST_BOAT, context -> new BoatRenderer(context, ModModelLayerLocations.WILLOW_CHEST_BOAT));
 	}

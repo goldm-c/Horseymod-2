@@ -5,13 +5,8 @@ import chloe.horseymod.world.ModConfiguredFeatures;
 import chloe.horseymod.world.ModPlacedFeatures;
 import net.fabricmc.fabric.api.datagen.v1.DataGeneratorEntrypoint;
 import net.fabricmc.fabric.api.datagen.v1.FabricDataGenerator;
-import net.fabricmc.fabric.api.datagen.v1.FabricPackOutput;
-import net.fabricmc.fabric.api.datagen.v1.provider.FabricDynamicRegistryProvider;
-import net.minecraft.core.HolderLookup;
 import net.minecraft.core.RegistrySetBuilder;
 import net.minecraft.core.registries.Registries;
-
-import java.util.concurrent.CompletableFuture;
 
 public class HorseymodDatagen implements DataGeneratorEntrypoint {
     @Override
@@ -21,9 +16,11 @@ public class HorseymodDatagen implements DataGeneratorEntrypoint {
         pack.addProvider(ModModelProvider::new);
         pack.addProvider(ModEnglishLangProvider::new);
         pack.addProvider(ModBlockTagsProvider::new);
-        pack.addProvider(ModLootTableProvider::new);
+        pack.addProvider(ModBlockLootTableProvider::new);
+        pack.addProvider(ModEntityLootTableProvider::new);
         pack.addProvider(ModRecipeProvider::new);
         pack.addProvider(ModItemTagsProvider::new);
+        pack.addProvider(ModSoundsProvider::new);
         pack.addProvider(HorseymodDataProvider::new);
     }
     @Override

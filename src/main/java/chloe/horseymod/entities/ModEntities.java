@@ -13,10 +13,17 @@ import net.minecraft.world.entity.vehicle.boat.Boat;
 import net.minecraft.world.entity.vehicle.boat.ChestBoat;
 
 public class ModEntities {
+    public static final ResourceKey<EntityType<?>> DUCK_KEY = ResourceKey.create(Registries.ENTITY_TYPE,
+            Identifier.fromNamespaceAndPath(Horseymod2.MOD_ID, "duck"));
+
     public static final ResourceKey<EntityType<?>> WILLOW_BOAT_KEY = ResourceKey.create(Registries.ENTITY_TYPE,
             Identifier.fromNamespaceAndPath(Horseymod2.MOD_ID, "willow_boat"));
     public static final ResourceKey<EntityType<?>> WILLOW_CHEST_BOAT_KEY = ResourceKey.create(Registries.ENTITY_TYPE,
             Identifier.fromNamespaceAndPath(Horseymod2.MOD_ID, "willow_chest_boat"));
+
+    public static final EntityType<DuckEntity> DUCK = Registry.register(BuiltInRegistries.ENTITY_TYPE,
+            Identifier.fromNamespaceAndPath(Horseymod2.MOD_ID, "duck"),
+            EntityType.Builder.of(DuckEntity::new, MobCategory.CREATURE).sized(0.5f, 0.4f).build(DUCK_KEY));
 
     public static final EntityType<Boat> WILLOW_BOAT = Registry.register(BuiltInRegistries.ENTITY_TYPE,
             Identifier.fromNamespaceAndPath(Horseymod2.MOD_ID, "willow_boat"),

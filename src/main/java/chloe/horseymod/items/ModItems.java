@@ -27,6 +27,8 @@ public class ModItems {
     public static final Item WILLOW_HANGING_SIGN = registerItem("willow_hanging_sign",
             properties -> new HangingSignItem(ModBlocks.WILLOW_HANGING_SIGN, ModBlocks.WILLOW_WALL_HANGING_SIGN, properties));
     public static final Item SALT = registerItem("salt", Item::new);
+    public static final Item DUCK_SPAWN_EGG = registerItem("duck_spawn_egg",
+            properties -> new SpawnEggItem(properties.spawnEgg(ModEntities.DUCK)));
 
     private static Item registerItem(String name, Function<Item.Properties, Item> function) {
         return Registry.register(BuiltInRegistries.ITEM, Identifier.fromNamespaceAndPath(Horseymod2.MOD_ID, name),
@@ -46,6 +48,9 @@ public class ModItems {
         });
         CreativeModeTabEvents.modifyOutputEvent(CreativeModeTabs.INGREDIENTS).register(output -> {
             output.accept(SALT);
+        });
+        CreativeModeTabEvents.modifyOutputEvent(CreativeModeTabs.SPAWN_EGGS).register(output -> {
+            output.accept(DUCK_SPAWN_EGG);
         });
 
     }

@@ -3,12 +3,14 @@ package chloe.horseymod;
 import chloe.horseymod.blocks.ModBlockEntities;
 import chloe.horseymod.blocks.ModBlockTags;
 import chloe.horseymod.blocks.ModBlocks;
+import chloe.horseymod.entities.DuckEntity;
 import chloe.horseymod.entities.ModEntities;
 import chloe.horseymod.items.ModItemTags;
 import chloe.horseymod.items.ModItems;
 import chloe.horseymod.world.ModWorldGeneration;
 import net.fabricmc.api.ModInitializer;
 
+import net.fabricmc.fabric.api.object.builder.v1.entity.FabricDefaultAttributeRegistry;
 import net.fabricmc.fabric.api.registry.CompostableRegistry;
 import net.fabricmc.fabric.api.registry.FlammableBlockRegistry;
 import net.fabricmc.fabric.api.registry.FuelValueEvents;
@@ -36,6 +38,9 @@ public class Horseymod2 implements ModInitializer {
 		ModItems.registerModItems();
 		ModEntities.registerModEntities();
 		ModWorldGeneration.generateModWorldGen();
+		ModSounds.registerModSounds();
+
+		FabricDefaultAttributeRegistry.register(ModEntities.DUCK, DuckEntity.createAttributes());
 
 		FuelValueEvents.BUILD.register((builder, context) -> {
 				builder.add(ModItemTags.TABLES, 300);

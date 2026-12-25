@@ -104,11 +104,21 @@ public class ModEnglishLangProvider extends FabricLanguageProvider {
         translationBuilder.add("item.horseymod-2.willow_sign", "Willow Sign");
         translationBuilder.add("block.horseymod-2.willow_hanging_sign", "Willow Hanging Sign");
         translationBuilder.add("block.horseymod-2.willow_wall_hanging_sign", "Willow Hanging Sign");
+        translationBuilder.add("block.horseymod-2.cattails", "Cattails");
+        translationBuilder.add("block.horseymod-2.frogbit", "Frogbit");
+
         translationBuilder.add("item.horseymod-2.willow_hanging_sign", "Willow Hanging Sign");
         translationBuilder.add("item.horseymod-2.willow_boat", "Willow Boat");
         translationBuilder.add("item.horseymod-2.willow_chest_boat", "Willow Chest Boat");
         translationBuilder.add("item.horseymod-2.salt", "Salt");
-        translationBuilder.add("block.horseymod-2.cattails", "Cattails");
-        translationBuilder.add("block.horseymod-2.frogbit", "Frogbit");
+        translationBuilder.add("item.horseymod-2.duck_spawn_egg", "Duck Spawn Egg");
+
+        translationBuilder.add("entity.horseymod-2.duck", "Duck");
+        translationBuilder.add("entity.horseymod-2.willow_boat", "Willow Boat");
+        translationBuilder.add("entity.horseymod-2.willow_chest_boat", "Willow Chest Boat");
+
+        translationBuilder.add("sounds.horseymod-2.duck_ambient", "Duck quacks");
+        translationBuilder.add("sounds.horseymod-2.duck_hurt", "Duck hurt");
+        translationBuilder.add("sounds.horseymod-2.duck_death", "Duck dies");
     }
 }

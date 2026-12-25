@@ -90,9 +90,16 @@
   "block.horseymod-2.willow_wall_hanging_sign": "Willow Hanging Sign",
   "block.horseymod-2.willow_wall_sign": "Willow Sign",
   "block.horseymod-2.willow_wood": "Willow Wood",
+  "entity.horseymod-2.duck": "Duck",
+  "entity.horseymod-2.willow_boat": "Willow Boat",
+  "entity.horseymod-2.willow_chest_boat": "Willow Chest Boat",
+  "item.horseymod-2.duck_spawn_egg": "Duck Spawn Egg",
   "item.horseymod-2.salt": "Salt",
   "item.horseymod-2.willow_boat": "Willow Boat",
   "item.horseymod-2.willow_chest_boat": "Willow Chest Boat",
   "item.horseymod-2.willow_hanging_sign": "Willow Hanging Sign",
-  "item.horseymod-2.willow_sign": "Willow Sign"
+  "item.horseymod-2.willow_sign": "Willow Sign",
+  "sounds.horseymod-2.duck_ambient": "Duck quacks",
+  "sounds.horseymod-2.duck_death": "Duck dies",
+  "sounds.horseymod-2.duck_hurt": "Duck hurt"
 }

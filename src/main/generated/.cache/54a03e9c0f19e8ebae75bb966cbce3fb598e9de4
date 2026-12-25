@@ -94,6 +94,7 @@ ee614339ce4258a8ba1795e59a48fd8dace01aaa assets/horseymod-2/items/dripstone_bric
 7c56b625001c97adf55fd8b97bab6eb2ec50b37a assets/horseymod-2/items/dripstone_slab.json
 b08f847a9f02a46e72d22370dbfbbfc8e6c80e06 assets/horseymod-2/items/dripstone_stairs.json
 0b99ca9d21182083d1ea2255ca82a474c114b38f assets/horseymod-2/items/dripstone_wall.json
+14bcbbd29246606c60184d24f915cf6cbcd98c2a assets/horseymod-2/items/duck_spawn_egg.json
 cc169bf55b8852c8bc2959fd5f1ab300503b6992 assets/horseymod-2/items/jungle_table.json
 78f76e2a627b803a04cfb5b8f456eaa6e0ee29e4 assets/horseymod-2/items/malachite.json
 4ba8802f37656e00778a24638fc612769f981637 assets/horseymod-2/items/malachite_brick_slab.json
@@ -337,6 +338,7 @@ b7199a5ebd9e1284203c0e4b5867b9ec465abebe assets/horseymod-2/models/block/willow_
 5767406dd7134400c6c4293e1851cbeda7ca1c36 assets/horseymod-2/models/block/willow_trapdoor_top.json
 8dbd4f615dfa398a63343c59443637f3b36568af assets/horseymod-2/models/block/willow_wall_hanging_sign.json
 863204785351936fb0b44310c7079b9bbd97b6af assets/horseymod-2/models/block/willow_wall_sign.json
+5fc646ea647b257d88e79726d7713a2f31eaf7a4 assets/horseymod-2/models/item/duck_spawn_egg.json
 9107db14b6e770cac13ccc27b74aed047cc461f2 assets/horseymod-2/models/item/salt.json
 a130f76b67fdce8fa4ad1b4c375d9ab2420c4326 assets/horseymod-2/models/item/willow_boat.json
 df5f6c7efbf136bf89707e9bbc5ab3d7d14145ff assets/horseymod-2/models/item/willow_chest_boat.json
